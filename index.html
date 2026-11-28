@@ -185,13 +185,18 @@
 		  width: 100dvw;
 		  height: 100dvh;
       z-index: 102;
-		  background: url("fundo.jpg");
-		  background-size: cover;
-		  background-repeat: no-repeat;
 		  transform: translateY(-110%);
 		  color: #fff;
 		  transition: transform 0.6s ease;
 	  }
+		#janelacontato:before {
+			content: "";
+			width: 100dvw;
+			height: 100dvh;
+		    position: relative;
+			background: linear-gradient("grama.jpeg");
+			filter: blur(10px);
+		}	
     #janelacontato p:first-of-type {
       margin-top: 10px;
       font-weight: bold;
