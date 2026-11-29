@@ -599,18 +599,25 @@
 			margin-top: 0;
 			margin-bottom: 10px;
 		}
-		.galeriadefotosdoservico {
+		.containergaleriaservicos {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			flex-direction: column;
+			justify-self: center;
+			padding-top: 1px;
+			padding-bottom: 10px;
+			padding-left: 1px;
+			padding-right: 1px;
+		}
+		.fotosdagaleria {
 			display: grid;
 			grid-template-columns: 1fr 1fr;
 			justify-self: center;
 			align-items: center;
 			justify-content: center;
-			padding-left: 1px;
-			padding-right: 1px;
-			padding-top: 1px;
-			padding-bottom: 10px;
 		}
-		.galeriadefotosdoservico img {
+		.fotosdagaleria img {
 			width: 150px;
 			height: 150px;
 			border-radius: 14px;
@@ -637,9 +644,11 @@
 	<h2>Onde atendo</h2>
 	<p class="local">Atendo em Mandaguaçu - PR</p>
 	</div>
-	<div class="galeriadefotosdoservico">
+	<div class="containergaleriaservicos">
+	<div class="fotosdagaleria">
 		<img src="Jardim2.jpg">
 		<img src="depois2.jpg">
+	</div>
 	</div>
 	<div id="antesedepois">
 	<h2>Veja como ficou um dos terrenos que rocei:</h2>
