@@ -687,14 +687,17 @@ const sobre = document.getElementById('sobre');
 const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 	function enternosdivswhatsappeinstagramluiz(el) {
-		if (janelacontato.classList.contains('aberta') || janelasobrenos.classList.contains('aberta')) {
+			const umadasjanelasestaaberta =
+				janelacontato.classList.contains('aberta')
+	            janelasobrenos.classList.contains('aberta');
+		const teclas = e.key = 'Enter'
+		e.key = ' ';
 		el.addEventListener('keydown', (e) => {
-			if (e.key === 'Enter' || e.key === ' ') {
+			if (teclas && umadasjanelasestaaberta) {
 				e.preventDefault();
-				el.click();
-	}
+	            el.click();
+			}
 	});
-	}
 	}
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
