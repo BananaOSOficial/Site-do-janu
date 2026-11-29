@@ -690,9 +690,8 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 			const umadasjanelasestaaberta =
 				janelacontato.classList.contains('aberta')
 	            janelasobrenos.classList.contains('aberta');
-		const teclas = e.key = 'Enter'
-		e.key = ' ';
 		el.addEventListener('keydown', (e) => {
+			const teclas = e.key === 'Enter' || e.key === ' ';
 			if (teclas && umadasjanelasestaaberta) {
 				e.preventDefault();
 	            el.click();
