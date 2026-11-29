@@ -691,10 +691,11 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 				janelacontato.classList.contains('aberta')  || janelasobrenos.classList.contains('aberta');
 		el.addEventListener('keydown', (e) => {
 			const teclas = e.key === 'Enter' || e.key === ' ';
-			if (!umadasjanelasestaaberta) return;
-			if (teclas) {
+			if (tecla && umadasjanelasestaaberta) {
 				e.preventDefault();
 	            el.click();
+			} else {
+				return;
 			}
 	});
 	}
