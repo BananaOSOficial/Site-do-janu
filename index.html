@@ -688,8 +688,7 @@ const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 	function enternosdivswhatsappeinstagramluiz(el) {
 			const umadasjanelasestaaberta =
-				janelacontato.classList.contains('aberta')
-	            janelasobrenos.classList.contains('aberta');
+				janelacontato.classList.contains('aberta')  || janelasobrenos.classList.contains('aberta');
 		el.addEventListener('keydown', (e) => {
 			const teclas = e.key === 'Enter' || e.key === ' ';
 			if (teclas && umadasjanelasestaaberta) {
