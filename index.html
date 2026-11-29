@@ -687,12 +687,14 @@ const sobre = document.getElementById('sobre');
 const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 	function enternosdivswhatsappeinstagramluiz(el) {
+		if (janelacontato.classList.contains('aberta') || janelasobrenos.classList.contains('aberta')) {
 		el.addEventListener('keydown', (e) => {
 			if (e.key === 'Enter' || e.key === ' ') {
 				e.preventDefault();
 				el.click();
 	}
 	});
+	}
 	}
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
