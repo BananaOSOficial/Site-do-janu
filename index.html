@@ -686,12 +686,14 @@ const janelasobrenos = document.getElementById('janelasobrenos');
 const sobre = document.getElementById('sobre');
 const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
+	if (janelacontato.classList.contains('aberta')) {
 	whatsappdiv.addEventListener('keydown', (e) => {
 	if (e.key === 'Enter' || e.key === ' ') {
 		e.preventDefault();
 	whatsapp.click();
 	}
 	});
+	}
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
 		svgdobotaofecharsbnos.style.fill = '';
@@ -710,18 +712,30 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 	instagramluizdiv.addEventListener('click', () => {
 		window.open('https://www.instagram.com/luizdoceleron', "_blank");
 	});
+	if (janelasobrenos.classList.contains('aberta')) {
 	instagramluizdiv.addEventListener('keydown', (e) => {
+	if (e.key === 'Enter' || e.key === ' ') {
 	e.preventDefault();
 	instagramluizdiv.click();
+	}
 	});
+	}
+	if (janelacontato.classList.contains('aberta')) {
 	fecharjanelacontato.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
 	e.preventDefault();
 	instagramluizdiv.click();
+	}
 	});
+	}
+	if (janelasobrenos.classList.contains('aberta')) {
 	fecharjanelasobrenos.addEventListener('keydown', (e) => {
+		if (e.key === 'Enter' || e.key === ' ') {
 		e.preventDefault();
 		instagramluizdiv.click();
+		}
 	});
+	}
 contato.onclick = function() {
 	const svg = fecharjanelacontato.querySelector('svg path');
 	svg.style.fill = '';
