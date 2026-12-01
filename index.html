@@ -466,8 +466,13 @@
 			border-radius: 14px;
 			border: 2px solid rgb(102,187,106);
 			width: fit-content;
+			transition: opacity 0.5s ease-out;
+			opacity: 0;
 			grid-template-columns: 1fr 1fr;
 			margin-top: 10px;
+		}
+		.imgetextosantesedepois.animar {
+			opacity: 1;
 		}
 		.imgetextosantesedepois:after {
 			content: "";
@@ -675,8 +680,13 @@
 			background: linear-gradient(45deg, #0F0F0F, #303134);
 			border-radius: 14px;
 			padding: 10px;
+			transition: opacity 0.5s ease-out;
+			opacity: 0;
 			border: 2px solid rgb(102, 187, 106);
 			justify-content: center;
+		}
+		.fotosdagaleria.animar {
+			opacity: 1;
 		}
 		.fotosdagaleria img {
 			object-fit: contain;
@@ -815,6 +825,21 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 			}
 	});
 	}
+	const elementosparaanimar = document.querySelector('.animar');
+
+	const IntersectionObserver = new IntersectionObserver((entradas) => {
+		entradas.forEach((entrada) {
+			if (entrada.isIntersecting) {
+				entrada.target.classList.add('animar');
+				IntersectionObserver.unobserve(entrada.target);
+			}
+		})
+	}, {
+		threshold: 0.15;
+	}):
+	elementosparaanimar.forEach((elemento) {
+		IntersectionObserver.observe(elemento);
+	});
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
 		svgdobotaofecharsbnos.style.fill = '';
