@@ -235,9 +235,10 @@
 		  background-repeat: no-repeat;
 		  height: 100dvh;
       z-index: 102;
+		  opacity: 0;
 		  transform: translateY(-110%);
 		  color: #fff;
-		  transition: transform 0.6s ease-out;
+		  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 	  }
 	  .headerjanelacontato {
           position: relative;
@@ -254,6 +255,7 @@
 	  }
 	  #janelacontato.aberta {
 		  transform: translateY(0);
+		  opacity: 1;
 	  }
 	  #whatsapp {
 		  display: flex;
@@ -348,8 +350,9 @@
 			background-size: cover;
 			background-repeat: no-repeat;
 			transform: translateY(-150%);
-			transition: transform 0.6s ease-out;
+			transition: opacity 0.8s ease-out transform 0.8s ease-out;
 			z-index: 102;
+			opacity: 0;
 			text-align: center;
 		}
 		#janelasobrenos:after {
@@ -367,6 +370,7 @@
 		}
 		#janelasobrenos.aberta {
 			transform: translateY(0);
+			opacity: 1;
 		}
 		.headerjanelasobrenos {
 			position: relative;
