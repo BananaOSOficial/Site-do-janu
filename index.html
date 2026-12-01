@@ -827,18 +827,18 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 	}
 	const elementosparaanimar = document.querySelectorAll('.animar');
 
-	const IntersectionObserver = new IntersectionObserver((entradas) => {
+	const Intersectionobservador = new IntersectionObserver((entradas) => {
 		entradas.forEach((entrada) => {
 			if (entrada.isIntersecting) {
 				entrada.target.classList.add('animar');
-				IntersectionObserver.unobserve(entrada.target);
+				Intersectionobservador.unobserve(entrada.target);
 			}
 		});
 	}, {
 		threshold: 0.15
 	});
 	elementosparaanimar.forEach((elemento) => {
-		IntersectionObserver.observe(elemento);
+		Intersectionobservador.observe(elemento);
 	});
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
