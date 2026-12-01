@@ -839,7 +839,8 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 			}
 		});
 	}, {
-		threshold: 0.15
+		threshold: 0.15,
+		rootMargin: "0 0 -50px 0";
 	});
 	elementosparaanimar.forEach((elemento) => {
 		Intersectionobservador.observe(elemento);
