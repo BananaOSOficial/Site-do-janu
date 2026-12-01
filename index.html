@@ -828,16 +828,16 @@ const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 	const elementosparaanimar = document.querySelector('.animar');
 
 	const IntersectionObserver = new IntersectionObserver((entradas) => {
-		entradas.forEach((entrada) {
+		entradas.forEach((entrada) => {
 			if (entrada.isIntersecting) {
 				entrada.target.classList.add('animar');
 				IntersectionObserver.unobserve(entrada.target);
 			}
 		})
 	}, {
-		threshold: 0.15;
-	}):
-	elementosparaanimar.forEach((elemento) {
+		threshold: 0.15
+	});
+	elementosparaanimar.forEach((elemento) => {
 		IntersectionObserver.observe(elemento);
 	});
 	sobre.onclick = function() {
