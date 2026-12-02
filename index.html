@@ -989,9 +989,11 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const svgpathpersonalizarfundo = personalizarfundo.querySelector('svg path');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
+		body.style.overflow = '';
 	}
 	personalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.add('aberta');
+		body.style.overflow = 'hidden';
 	}
 	darkbutton.onclick = function() {
 		janelapersonalizarfundo.classList.remove('temaclaro');
