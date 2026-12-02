@@ -750,14 +750,15 @@
 			top: -150%;
 			left: 50%;
 			transform: translate(-50%, -150%);
-			background: #203323;
+			background: linear-gradient(#203323, #203323) padding-box, linear-gradient(90deg, #4A7C59, #6FB873) border-box;
 			width: 80dvw;
 			height: 80dvh;
 			border-radius: 14px;
+			border: 2px solid transparent;
 			transition: transform 0.35s ease;
 		}
 		#janelapersonalizarfundo.temaclaro {
-			background: #81C784;
+			background: linear-gradient(#81C784, #81C784) padding-box, linear-gradient(90deg, #4A7C59, #6FB873) border-box;
 		}
 		#janelapersonalizarfundo.aberta {
 			transform: translate(-50%, -50%);
@@ -794,7 +795,7 @@
 		}
 		.botoestemas {
 			display: flex;
-			flex-direction: column;
+			flex-direction: row;
 			justify-self: center;
 			margin-top: 10px;
 			gap: 5px;
