@@ -730,6 +730,59 @@
 			flex-direction: column;
 			gap: 5px;
 		}
+		.personalizarfundo {
+	       background-color: #A5D6A7
+		   position: fixed;
+		   bottom: 10px;
+		   border-radius: 999px;
+			color: #15211a;
+			padding: 10px;
+		}
+		#janelapersonalizarfundo {
+			position: fixed;
+			top: 50%;
+			left: 50%;
+			transform: translate(-150%, -50%);
+			background: #15211a, linear-gradient(90deg, #4A7C59, #6FB873) border-box;
+			width: 80dvw;
+			height: 80dvh;
+			border-radius: 14px;
+			border: 2px solid transparent;
+		}
+		#janelapersonalizarfundo.temaclaro {
+			background: #81C784, linear-gradient(90deg, #4A7C59, #6FB873);
+		}
+		#janelapersonalizarfundo.aberta {
+			transform: translateX(-50%);
+		}
+		#janelapersonalizarfundo h2 {
+			background: linear-gradient(90deg, #4A7C59, #6FB873);
+		}
+		.fecharjanelapersonalizarfundo {
+			width: 32px;
+			height: 32px;
+		}
+		.fecharjanelapersonalizarfundo svg {
+			width: 32px;
+			height: 32px;
+		}
+		.botoestemas {
+			align-self: center;
+		}
+		.dark {
+			background-color: #15211a;
+			border-radius: 10px;
+			width: 32px;
+			height: 32px;
+			border: 2px solid #4A7C59;
+		}
+		.light {
+			background-color: #81C784;
+			border-radius: 10px;
+			width: 32px;
+			border: 2px solid #6FB873;
+			height: 32px;
+		}
 	</style>
 </head>
 <body>
@@ -738,6 +791,7 @@
 <path d="M4 6H20M4 12H20M4 18H20" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 	</svg></button>
 </header>
+<button class="personalizarfundo">Personalizar fundo</button>
 <main>
 	<div class="textomain1">
 	<h2>Seu jardim bem cuidado, do jeitinho que você merece!</h2>
@@ -791,6 +845,16 @@
 	  Sobre nós</button>
 	  </div>
 </div>
+	<div id="janelapersonalizarfundo">
+		<h2>Personalizar fundo</h2>
+		<button class="fecharjanelapersonalizarfundo"><svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM8.96963 8.96965C9.26252 8.67676 9.73739 8.67676 10.0303 8.96965L12 10.9393L13.9696 8.96967C14.2625 8.67678 14.7374 8.67678 15.0303 8.96967C15.3232 9.26256 15.3232 9.73744 15.0303 10.0303L13.0606 12L15.0303 13.9696C15.3232 14.2625 15.3232 14.7374 15.0303 15.0303C14.7374 15.3232 14.2625 15.3232 13.9696 15.0303L12 13.0607L10.0303 15.0303C9.73742 15.3232 9.26254 15.3232 8.96965 15.0303C8.67676 14.7374 8.67676 14.2625 8.96965 13.9697L10.9393 12L8.96963 10.0303C8.67673 9.73742 8.67673 9.26254 8.96963 8.96965Z" fill="#fff"/>
+		</svg></button>
+		<div class="botoestemas">
+		<button class="dark"></button>
+		<button class="light"></button>
+		</div>
+	</div>
 <div id="janelasobrenos">
 	<div class="headerjanelasobrenos">
 		<div class="svgeh2sobrenos">
@@ -856,6 +920,24 @@ const janelasobrenos = document.getElementById('janelasobrenos');
 const sobre = document.getElementById('sobre');
 const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
+const personalizarfundo = document.querySelector('.personalizarfundo');
+const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo');
+    const lightbutton = document.querySelector('.light');
+	const darkbutton = document.querySelector('.dark');
+	const body = document.body;
+	personalizarfundo.onclick = function() {
+		janelapersonalizarfundo.classList.add('aberta');
+	}
+	darkbutton.onclick = function() {
+		janelapersonalizarfundo.classList.remove('temaclaro');
+		body.style.background = '';
+		menu.style.background = '';
+	}
+	lightbutton.onclick = function() {
+		janelapersonalizarfundo.classList.add('temaclaro');
+		body.style.background = 'linear-gradient(45deg, #81C784, #6FB873)';
+		menu.style.background = 'linear-gradient(225deg, #81C784, #6FB873)';
+	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
 			const umadasjanelasestaaberta = janelacontato.classList.contains('aberta') || janelasobrenos.classList.contains('aberta');
