@@ -961,7 +961,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const body = document.body;
 	const fecharjanelapersonalizarfundo = document.querySelector('.fecharjanelapersonalizarfundo');
 	const textomain1 = document.querySelector('.textomain1');
-	const ptextomain1 = textomain1.querySelector('p');
+	const ptextomain1 = textomain1.querySelector(':scope > p');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 	}
