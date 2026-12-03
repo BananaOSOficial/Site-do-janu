@@ -1078,6 +1078,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		janelasobrenos.classList.add('aberta');
 		svgdobotaofecharsbnos.style.fill = '';
 		document.body.style.overflow = 'hidden';
+		abrirmenubtn.classList.remove('selecionado');
+		menu.classList.remove('aberto');
+		abrirmenubtn.style.left = '5px';
 	}
 	fecharjanelasobrenos.onclick = function() {
 		janelasobrenos.classList.remove('aberta');
