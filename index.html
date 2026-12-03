@@ -985,6 +985,7 @@ const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
 const personalizarfundo = document.querySelector('.personalizarfundo');
 const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo');
+	const btnsmenu = menu.querySelectorAll('button');
     const lightbutton = document.querySelector('.light');
 	const darkbutton = document.querySelector('.dark');
 	const body = document.body;
@@ -1006,6 +1007,10 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		janelapersonalizarfundo.classList.remove('temaclaro');
 		body.style.background = '';
 		menu.style.background = '';
+		btnsmenu.forEach((button) => {
+			button.style.background = '';
+			button.style.border = '';
+		});
 		ptextomain1.style.background = '';
 		ptextomain1.style.color = '';
 		personalizarfundo.style.background = '';
@@ -1022,6 +1027,10 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		janelapersonalizarfundo.classList.add('temaclaro');
 		body.style.background = '#DCEBDD';
 		menu.style.background = '#A5D6A7';
+		btnsmenu.forEach((button) => {
+			button.style.background = '#6FB873';
+			button.style.border = '2px solid #DCEBDD';
+		});
 		ptextomain1.style.background = 'linear-gradient(90deg, #3A5F56, #4A7C59)';
 		ptextomain1.style.color = '#FFFFFF';
 		personalizarfundo.style.background = '#203323';
