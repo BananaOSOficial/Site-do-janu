@@ -736,7 +736,7 @@
 			justify-content: center;
 		}
 		.personalizarfundo {
-	       background: #303134;
+	       background-color: #303134;
 		   position: fixed;
 		   display: flex;
 		   bottom: 10px;
@@ -750,10 +750,10 @@
 			align-items: center;
 			justify-content: center;
 			font-weight: bold;
-			transition: background 0.35s ease;
+			transition: background-color 0.35s ease, background-image 0.35s ease;
 		}
 		.personalizarfundo:hover {
-			background: linear-gradient(90deg, #30363D, #303134);
+			background-image: linear-gradient(90deg, #30363D, #303134);
 		}
 		.personalizarfundo svg path {
 			fill: #fff;
@@ -1043,9 +1043,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		ptextomain1.style.background = '';
 		ptextomain1.style.color = '';
-		personalizarfundo.style.background = '';
-		personalizarfundo.style.color = '';
-		svgpathpersonalizarfundo.style.fill = '';
+		personalizarfundo.style.backgroundColor = '';
 		personalizarfundo.style.borderColor = '';
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
@@ -1064,10 +1062,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		ptextomain1.style.background = 'linear-gradient(90deg, #3A5F56, #4A7C59)';
 		ptextomain1.style.color = '#FFFFFF';
-		personalizarfundo.style.background = '#203323';
+		personalizarfundo.style.backgroundColor = '#203323';
 		personalizarfundo.style.borderColor = '#4A7C59';
-		personalizarfundo.style.color = '#fff';
-		svgpathpersonalizarfundo.style.fill = '#fff';
 		lightbutton.style.transform = 'scale(1.1)';
 		darkbutton.style.transform = 'scale(1)';
 		todospdomain.forEach((p) => {
