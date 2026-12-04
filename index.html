@@ -710,9 +710,10 @@
 		#containerjardineiro {
 			display: flex;
 			flex-direction: row;
-			background: url('fundojardinagem.jpg');
-			background-size: cover;
+			background: rgba(0,0,0,0.5), url('fundojardinagem.jpg');
+			background-size: auto auto, cover;
 			border-radius: 14px;
+			gap: 5px;
 			align-self: center;
 		}
 		#jardineiro img {
@@ -735,7 +736,6 @@
 			margin-right: 0;
 			border-radius: 0 14px 14px 0;
 			padding-right: 5px;
-			background-color: rgba(0,0,0,0.5);
 		}
 		.personalizarfundo {
 	       background-color: #303134;
