@@ -1060,8 +1060,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const main = document.querySelector('main');
 	const todospdomain = main.querySelectorAll('p');
 	const svgpathpersonalizarfundo = personalizarfundo.querySelector('svg path');
-	const svgsobre = sobre.querySelector('svg path');
-	const svgcontato = contato.querySelector('svg path');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
@@ -1077,10 +1075,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		btnsmenu.forEach((button) => {
 			button.style.backgroundColor = '';
 			button.style.borderColor = '';
-			button.style.color = '';
 		});
-		svgsobre.style.stroke = '';
-		svgcontato.style.fill = '';
 		ptextomain1.style.background = '';
 		ptextomain1.style.color = '';
 		personalizarfundo.classList.remove('temaclaro');
@@ -1100,10 +1095,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		btnsmenu.forEach((button) => {
 			button.style.backgroundColor = '#8c8c8c';
 			button.style.borderColor = '#303134';
-			button.style.color = '#303134';
 		});
-		svgcontato.style.fill = '#303134';
-		svgsobre.style.stroke = '#303134';
 		ptextomain1.style.background = 'linear-gradient(90deg, #3A5F56, #4A7C59)';
 		ptextomain1.style.color = '#FFFFFF';
 		personalizarfundo.classList.add('temaclaro');
