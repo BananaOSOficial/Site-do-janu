@@ -755,6 +755,13 @@
 		.personalizarfundo:hover {
 			background-image: linear-gradient(90deg, #30363D, #303134);
 		}
+		.personalizarfundo.temaclaro {
+			background-color: #203323;
+			border-color: #4A7C59;
+		}
+		.personalizarfundo:hover.temaclaro {
+			background-image: linear-gradient(90deg, #203323, #15211a);
+		}
 		.personalizarfundo svg path {
 			fill: #fff;
 		}
@@ -1043,9 +1050,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		ptextomain1.style.background = '';
 		ptextomain1.style.color = '';
-		personalizarfundo.style.backgroundColor = '';
-		personalizarfundo.style.borderColor = '';
-		personalizarfundo.style.backgroundImage = '';
+		personalizarfundo.classList.remove('temaclaro');
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
 		todospdomain.forEach((p) => {
@@ -1063,9 +1068,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		ptextomain1.style.background = 'linear-gradient(90deg, #3A5F56, #4A7C59)';
 		ptextomain1.style.color = '#FFFFFF';
-		personalizarfundo.style.backgroundColor = '#203323';
-		personalizarfundo.style.borderColor = '#4A7C59';
-		personalizarfundo.style.backgroundImage = 'linear-gradient(90deg, #203323, #4A7C59)';
+		personalizarfundo.classList.add('temaclaro');
 		lightbutton.style.transform = 'scale(1.1)';
 		darkbutton.style.transform = 'scale(1)';
 		todospdomain.forEach((p) => {
