@@ -1074,7 +1074,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const informacoes = document.querySelector('.informacoes');
 	const ptextomain1 = textomain1.querySelector(':scope > p');
 	const main = document.querySelector('main');
-	const informacoesp = informacoes.querySelectorAll('p');
+	const informacoesh2 = informacoes.querySelectorAll('h2');
 	const todospdomain = main.querySelectorAll('p');
 	const svgpathpersonalizarfundo = personalizarfundo.querySelector('svg path');
 	fecharjanelapersonalizarfundo.onclick = function() {
@@ -1104,7 +1104,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		informacoes.style.background = '';
 		informacoes.style.borderColor = '';
-		informacoesp.forEach((p) => {
+		informacoesh2.forEach((h2) => {
 			p.style.color = '';
 		});
 	}
@@ -1130,7 +1130,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		informacoes.style.background = 'rgba(255,255,255,0.9)';
 		informacoes.style.borderColor = 'rgba(0,0,0,0.3)';
 
-		informacoesp.forEach((p) => {
+		informacoesh2.forEach((h2) => {
 			p.style.color = '#000';
 		});
 	}
