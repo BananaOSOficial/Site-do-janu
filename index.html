@@ -887,22 +887,19 @@
 		.informacoes p {
 			width: fit-content;
 		}
-		.soldotextomain2 {
-			width: 35px;
-			height: 35px;
-			position: absolute;
-			border-radius: 999px;
-			background-color: #F7D117;
-			box-shadow: 0 0 10px #F7D117;
-			left: 10px;
-			top: 10px;
-		}
 		.galeriaicon {
 			width: 32px;
 			height: 32px;
-			background-color: #6FB873;
-			border-radius: 5px;
+		}
+		#h2eicongaleria {
+			width: fit-content;
 			padding: 10px;
+			background: linear-gradient(90deg, #4A7C59, #6FB873);
+			border-radius: 5px;
+			align-self: center;
+		}
+		#h2eicongaleria h2 {
+			margin: 0;
 		}
 	</style>
 </head>
@@ -936,7 +933,6 @@
     <p>Cuido do seu gramado com dedicação, qualidade e capricho. Ofereço serviços de jardinagem e roçada para deixar seu ambiente mais bonito, limpo e agradável. Faço roçadas em chacaras, terrenos baldios.</p>
 	</div>
 	<div class="textomain2">
-	<div class="soldotextomain2"></div>
 	<div class="informacoes">
 	<h2>O que eu faço</h2>
 	<p>• Roçada de terrenos</p>
@@ -946,8 +942,10 @@
 	</div>
 	</div>
 	<div class="containergaleriaservicos">
+		<div id="h2eicongaleria">
 		<img src="galeriaimg.png" class="galeriaicon">
 		<h2>Galeria de fotos do meu serviço</h2>
+		</div>
 	<div class="fotosdagaleria">
 		<img src="Jardim2.jpg">
 		<img src="Jardim3.jpg">
@@ -1103,7 +1101,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
-		body.style.background = "linear-gradient(rgba(255,255,255,0.65), rgba(255,255,255,0.65)), url('Jardim2.jpg')";
+		body.style.background = "linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), url('Jardim2.jpg')";
 		body.style.backgroundSize = 'auto auto, cover';
 		body.style.backgroundRepeat = 'no-repeat';
 		menu.style.background = '#C0C0C0';
@@ -1120,7 +1118,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		p.style.background = 'linear-gradient(90deg, #3A5F56, #4A7C59)';
 		p.style.color = '#fff';
 		});
-		informacoes.style.background = 'rgba(255,255,255,0.5)';
+		informacoes.style.background = 'rgba(255,255,255,0.9)';
 		informacoes.style.borderColor = 'rgba(0,0,0,0.3)';
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
