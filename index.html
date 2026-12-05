@@ -593,7 +593,19 @@
 			padding-left: 50px;
 			width: 300px;
 			align-items: flex-start;
+			animation: animarboneco 60ss ease;
 			position: relative;
+		}
+		@keyframes animarboneco {
+			0% {
+				background-position: left 0 bottom 90px, left 50%  bottom 0, 0 0;
+			}
+			50% {
+				background-position: left 0 bottom 100px, left 50% bottom 0, 0 0;
+			}
+			100% {
+				background-position: left 0 bottom 80px, left 50% bottom 0, 0 0;
+			}
 		}
 		.textomain2:before {
 			content: "";
