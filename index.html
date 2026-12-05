@@ -896,7 +896,7 @@
 			flex-direction: row;
 			gap: 5px;
 			width: fit-content;
-			padding: 10px;
+			padding: 5px;
 			background: linear-gradient(90deg, #4A7C59, #6FB873);
 			border-radius: 5px;
 			align-self: center;
@@ -905,6 +905,7 @@
 			margin: 0;
 			border: none;
 			background: transparent;
+			padding: 0;
 		}
 	</style>
 </head>
@@ -1106,6 +1107,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		informacoes.style.borderColor = '';
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '';
+			h2.style.textShadow = '';
 		});
 	}
 	lightbutton.onclick = function() {
@@ -1132,6 +1134,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '#000';
+			h2.style.textShadow = 'none';
 		});
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
