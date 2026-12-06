@@ -672,8 +672,8 @@
 			border-radius: 14px;
 			padding-bottom: 10px;
 			gap: 20px;
-			background-color: rgba(0,0,0,0.9);
-			border: 2px solid rgba(255,255,255,0.3);
+			background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)) padding-box, linear-gradient(45deg, #4A7C59, #6FB873) border-box;
+			border: 2px solid transparent;
 		}
 		.fotosdagaleria {
 			display: grid;
@@ -871,9 +871,9 @@
 			padding: 10px;
 			border-radius: 14px;
 			position: relative;
-		    background-color: rgba(0,0,0,0.9);
+		    background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)) padding-box, linear-gradient(45deg, #4A7C59, #6FB873) border-box;
 			z-index: 10;
-			border: 1px solid rgba(255,255,255,0.3);
+			border: 2px solid transparent;
 		}
 		.informacoes h2 {
 			background: transparent !important;
@@ -881,6 +881,9 @@
 		}
 		.informacoes p {
 			width: fit-content;
+			background: transparent !important;
+			padding: 0;
+			color: #fff;
 		}
 		.galeriaicon {
 			width: 32px;
