@@ -1149,6 +1149,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const depoisp = depois.querySelector('p');
 	const imgetextosantesedepois = document.querySelector('.imgetextosantesedepois');
 	const textomain2 = document.querySelector('.textomain2');
+	const textomain2todosp = textomain2.querySelectorAll('p');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
@@ -1190,6 +1191,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		depoisimg.style.borderColor = '';
 		antesimg.style.borderColor = '';
 		imgetextosantesedepois.classList.remove('temaclaro');
+		textomain2todosp.forEach((p) => {
+			p.style.color = '';
+		}
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1217,7 +1221,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			h2.style.color = '#000';
 			h2.style.textShadow = 'none';
 		});
-		containergaleriaservicos.style.backgroundColor = 'rgba(255,255,255,0.9)';
+		containergaleriaservicos.style.background = 'linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)) padding-box, linear-gradient(45deg, #4A7C59, #6FB873) border-box';
 		containergaleriaservicos.style.color = '#000';
 		depois.style.color = '#fff';
 		antes.style.color = '#fff';
@@ -1226,7 +1230,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		depoisimg.style.borderColor = 'rgba(0,0,0,0.5)';
 		antesimg.style.borderColor = 'rgba(0,0,0,0.5)';
 		imgetextosantesedepois.classList.add('temaclaro');
-		textomain2.style.color = '#000';
+		textomain2todosp.forEach((p) => {
+			p.style.color = '#000';
+		}
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
