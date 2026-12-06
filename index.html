@@ -1168,10 +1168,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	}, {
 		threshold: 0.15
 	});
-	 { 
-		elementoparaanimar.forEach((elemento) => {
-		Intersectionobservador.observe(elemento);
-	})
+	 {
+		Intersectionobservador.observe(elementoparaanimar);
 	 }
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
