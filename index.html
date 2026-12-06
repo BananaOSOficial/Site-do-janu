@@ -1169,9 +1169,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		threshold: 0.15
 	});
 	window.addEventListener('scroll', () => {
-	elementoparaanimar.forEach((elemento) => {
+	if (elementoparaanimar) {
 		Intersectionobservador.observe(elemento);
-	});
+	}
 	});
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
