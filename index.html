@@ -490,6 +490,9 @@
 			width: 2px;
 			transform: translate(-50%, -50%);
 		}
+		.imgetextosantesedepois.temaclaro::after {
+			background: rgba(0,0,0,0.5);
+		}
 		.antes {
 			display: flex;
 			flex-direction: column;
@@ -1140,6 +1143,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const antesimg = antes.querySelector('img');
 	const antesp = antes.querySelector('p');
 	const depoisp = depois.querySelector('p');
+	const imgetextosantesedepois = document.querySelector('.imgetextosantesedepois');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
@@ -1180,6 +1184,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		depoisp.style.background = '';
 		depoisimg.style.borderColor = '';
 		antesimg.style.borderColor = '';
+		imgetextosantesedepois.classList.remove('temaclaro');
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1216,6 +1221,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		depoisp.style.background = 'rgba(0,0,0,0.5)';
 		depoisimg.style.borderColor = 'rgba(0,0,0,0.5)';
 		antesimg.style.borderColor = 'rgba(0,0,0,0.5)';
+		imgetextosantesedepois.classList.add('temaclaro');
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
