@@ -470,11 +470,17 @@
 			height: fit-content;
 			background: linear-gradient(45deg, #4A7C59, #6FB873);
 			padding: 10px;
+			left: -150%;
 			border-radius: 14px;
 			width: fit-content;
 			transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 			opacity: 0;
+			transform: translateX(-150%);
 			grid-template-columns: 1fr 1fr;
+		}
+		.imgetextosantesedepois.animar {
+			transform: translateX(-50%);
+			left: 50%;
 		}
 		.imgetextosantesedepois:after {
 			content: "";
@@ -696,7 +702,7 @@
 		}
 		.fotosdagaleria.animar {
 			opacity: 1;
-			transform: scale(1.05);
+			transform: scale(1.1);
 		}
 		
 		.fotosdagaleria img {
@@ -1156,7 +1162,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			}
 	});
 	}
-	const elementoparaanimar = document.querySelector('.fotosdagaleria');
+	const elementosparaanimar = document.querySelectorAll('.fotosdagaleria, .imgetextosantesedepois');
 
 	const Intersectionobservador = new IntersectionObserver((entradas) => {
 		entradas.forEach((entrada) => {
@@ -1169,7 +1175,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		threshold: 0.15
 	});
 	 {
-		Intersectionobservador.observe(elementoparaanimar);
+		 elementosparaanimar.forEach((elementos) => {
+		Intersectionobservador.observe(elementos);
+		 });
 	 }
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
