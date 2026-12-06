@@ -1168,11 +1168,11 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	}, {
 		threshold: 0.15
 	});
-	window.addEventListener('scroll', () => {
-	if (elementoparaanimar) {
+	 { 
+		elementoparaanimar.forEach((elemento) => {
 		Intersectionobservador.observe(elemento);
-	}
-	});
+	})
+	 }
 	sobre.onclick = function() {
 		janelasobrenos.classList.add('aberta');
 		svgdobotaofecharsbnos.style.fill = '';
