@@ -681,7 +681,10 @@
 			background: transparent;
 			margin-top: 20px;
 			align-self: center;
+			border-radius: 14px;
 			gap: 20px;
+			background-color: rgba(0,0,0,0.9);
+			border: 2px solid rgba(255,255,255,0.3);
 		}
 		.fotosdagaleria {
 			display: grid;
@@ -1083,6 +1086,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const informacoesh2 = informacoes.querySelectorAll('h2');
 	const todospdomain = main.querySelectorAll('p');
 	const svgpathpersonalizarfundo = personalizarfundo.querySelector('svg path');
+   const containergaleriaservicos = document.querySelector('.containergaleriaservicos');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
@@ -1114,6 +1118,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			h2.style.color = '';
 			h2.style.textShadow = '';
 		});
+		containergaleriaservicos.style.backgroundColor = '';
+		containergaleriaservicos.style.borderColor = '';
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1141,6 +1147,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			h2.style.color = '#000';
 			h2.style.textShadow = 'none';
 		});
+		containergaleriaservicos.style.backgroundColor = 'rgba(255,255,255,0.9)';
+		containergaleriaservicos.style.borderColor = 'rgba(0,0,0,0.3)';
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
