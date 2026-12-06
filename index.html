@@ -512,31 +512,31 @@
 		.antes img {
 			border-radius: 0 0 14px 14px !important;
 			object-fit: contain;
-			border: 2px solid #3A5F46;
+			border: 2px solid rgba(255,255,255,0.5);
 			height: 150px !important;
 		}
 		.antes p {
-			background: #3A5F46 !important;
+			background: rgba(255,255,255,0.5) !important;
 			border-radius: 14px 14px 0 0 !important;
 			padding: 0 !important;
 	        width: 100%;
 			padding-top: 3px !important;
 			margin-top: 0 !important;
-			color: #fff;
+			color: #000;
 		}
 		.depois p {
-			background: #3A5F46 !important;
+			background: rgba(255,255,255,0.5) !important;
 			border-radius: 14px 14px 0 0 !important;
 			padding: 0 !important;
 			padding-top: 3px !important;
 			width: 100%;
 			margin-top: 0 !important;
-			color: #fff;
+			color: #000;
 		}
 		.depois img {
 			border-radius: 0 0 14px 14px !important;
 			object-fit: contain;
-			border: 2px solid #3A5F46;
+			border: 2px solid rgba(255,255,255,0.5);
 			height: 150px !important;
 		}
 		.textosobre {
@@ -1092,6 +1092,12 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const todospdomain = main.querySelectorAll('p');
 	const svgpathpersonalizarfundo = personalizarfundo.querySelector('svg path');
    const containergaleriaservicos = document.querySelector('.containergaleriaservicos');
+	const antes = document.querySelector('.antes');
+	const depois = document.querySelector('.depois');
+	const depoisimg = depois.querySelector('img');
+	const antesimg = antes.querySelector('img');
+	const antesp = antes.querySelector('p');
+	const depoisp = depois.querySelector('p');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
@@ -1126,6 +1132,12 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		containergaleriaservicos.style.backgroundColor = '';
 		containergaleriaservicos.style.borderColor = '';
 		containergaleriaservicos.style.color = '';
+		antes.style.color = '';
+		depois.style.color = '';
+		antesp.style.background = '';
+		depoisp.style.background = '';
+		depoisimg.style.borderColor = '';
+		antesimg.style.borderColor = '';
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1156,6 +1168,12 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		containergaleriaservicos.style.backgroundColor = 'rgba(255,255,255,0.9)';
 		containergaleriaservicos.style.borderColor = 'rgba(0,0,0,0.3)';
 		containergaleriaservicos.style.color = '#000';
+		depois.style.color = '#fff';
+		antes.style.color = '#fff';
+		antesp.style.background = 'rgba(0,0,0,0.5)';
+		depoisp.style.background = 'rgba(0,0,0,0.5)';
+		depoisimg.style.borderColor = 'rgba(0,0,0,0.5)';
+		antesimg.style.borderColor = 'rgba(0,0,0,0.5)';
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
