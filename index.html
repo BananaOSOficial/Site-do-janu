@@ -474,12 +474,7 @@
 			width: fit-content;
 			transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 			opacity: 0;
-			transform: scale(1);
 			grid-template-columns: 1fr 1fr;
-		}
-		.imgetextosantesedepois.animar {
-			opacity: 1;
-			transform: scale(1.05);
 		}
 		.imgetextosantesedepois:after {
 			content: "";
@@ -682,7 +677,6 @@
 			align-self: center;
 			border-radius: 14px;
 			gap: 20px;
-			padding-bottom: 10px;
 			background-color: rgba(0,0,0,0.9);
 			border: 2px solid rgba(255,255,255,0.3);
 		}
@@ -1162,7 +1156,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			}
 	});
 	}
-	const elementosparaanimar = document.querySelectorAll('.fotosdagaleria, .imgetextosantesedepois');
+	const elementoparaanimar = document.querySelector('.fotosdagaleria);
 
 	const Intersectionobservador = new IntersectionObserver((entradas) => {
 		entradas.forEach((entrada) => {
@@ -1175,7 +1169,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		threshold: 0.15
 	});
 	window.addEventListener('scroll', () => {
-	elementosparaanimar.forEach((elemento) => {
+	elementoparaanimar.forEach((elemento) => {
 		Intersectionobservador.observe(elemento);
 	});
 	});
