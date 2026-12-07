@@ -1261,7 +1261,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		textosobre.style.background = '';
 		textosobre.style.color = '';
-		localStorage.setItem('temaescuro');
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1303,7 +1302,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		});
 		textosobre.style.background = 'linear-gradient(#fff, #fff) padding-box, linear-gradient(45deg, #4A7C59, #6FB873) border-box';
 		textosobre.style.color = '#000';
-		localStorage.setItem('temaclaro');
+		localStorage.setItem('tema', 'claro');
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
@@ -1384,7 +1383,7 @@ abrirmenubtn.onclick = function() {
 }
 }
 window.onload = function() {
-	const temaclarosalvo = localStorage.getItem('temaclaro');
+	const temaclarosalvo = localStorage.getItem('tema', 'claro');
 	if (temaclarosalvo) {
 		lightbutton.click();
 	} else {
