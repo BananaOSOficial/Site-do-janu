@@ -1247,7 +1247,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		janelapersonalizarfundo.classList.add('aberta');
 		body.style.overflow = 'hidden';
 	}
-	const temasalvo = localStorage.getItem('tema');
+	const temasalvonolocalstorage = localStorage.getItem('tema');
 	darkbutton.onclick = function() {
 		janelapersonalizarfundo.classList.remove('temaclaro');
 		body.style.background = '';
@@ -1291,7 +1291,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textosobre.style.background = '';
 		textosobre.style.color = '';
 		localdiv.classList.remove('temaclaro');
-		if (temasalvo !== 'escuro') {
+		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
 		}
 	}
@@ -1340,7 +1340,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textosobre.style.background = 'linear-gradient(#fff, #fff) padding-box, linear-gradient(45deg, #4A7C59, #6FB873) border-box';
 		textosobre.style.color = '#000';
 		localdiv.classList.add('temaclaro');
-		if (temasalvo !== 'claro') {
+		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
 		}
 	}
