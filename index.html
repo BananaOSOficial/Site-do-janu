@@ -920,7 +920,12 @@
 			align-self: center;
 			justify-content: center;
 			gap: 1px;
+			padding: 5px;
+			border-radius: 14px;
 			margin-top: 10px;
+		}
+		#localdiv.temaclaro {
+			background: #000;
 		}
 		#localdiv h2 {
 			margin: 0;
@@ -944,6 +949,10 @@
 			align-self: center;
 			justify-content: center;
 			gap: 5px;
+			padding: 5px;
+		}
+		#oquefacodiv.temaclaro {
+			background: #000;
 		}
 		#oquefacodiv h2 {
 			margin: 0;
@@ -1244,6 +1253,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const textomain2todosp = textomain2.querySelectorAll('p');
 	const textosobre = document.querySelector('.textosobre');
 	const localdiv = document.getElementById('localdiv');
+	const oquefacodiv = document.getElementById('oquefacodiv');
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
@@ -1278,7 +1288,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		informacoes.style.borderColor = '';
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '';
-			h2.style.backgroundColor = '';
 			h2.style.textShadow = '';
 		});
 		containergaleriaservicos.style.background = '';
@@ -1295,6 +1304,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
 		}
+		oquefacodiv.classList.remove('temaclaro');
+		localdiv.classList.remove('temaclaro');
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1325,8 +1336,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '#FFF';
-			h2.style.backgroundColor = '#000';
-			h2.style.padding = '5px';
 			h2.style.textShadow = 'none';
 		});
 		containergaleriaservicos.style.background = 'url("lightbackground.jpg")';
@@ -1345,6 +1354,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
 		}
+		oquefacodiv.classList.add('temaclaro');
+		localdiv.classList.add('temaclaro');
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
