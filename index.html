@@ -1401,14 +1401,11 @@ abrirmenubtn.onclick = function() {
 }
 }
 window.onload = function() {
-	const temaclarosalvo = localStorage.getItem('tema', 'claro');
-	const temaescurosalvo = localStorage.getItem('tema', 'escuro');
-	if (temaclarosalvo) {
+	const temasalvo = localStorage.getItem('tema');
+	if (temasalvo === 'claro') {
 		lightbutton.click();
 	} else {
-		if (temaescurosalvo) {
 		darkbutton.click();
-		}
 	}
 }
 </script>
