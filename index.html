@@ -480,15 +480,12 @@
 			content: "";
 			position: absolute;
 			left: 50%;
-			background: linear-gradient(#C3C3C3, #6e6b6b);
+			background: #6FB873;
 			top: 50%;
 			height: 80%;
 			border-radius: 999px;
 			width: 2px;
 			transform: translate(-50%, -50%);
-		}
-		.imgetextosantesedepois.temaclaro::after {
-			background: rgba(0,0,0,0.5);
 		}
 		.antes {
 			display: flex;
@@ -510,31 +507,31 @@
 		.antes img {
 			border-radius: 0 0 14px 14px !important;
 			object-fit: contain;
-			border: 2px solid #C3C3C3;
+			border: 2px solid #4A7C59;
 			height: 150px !important;
 		}
 		.antes p {
-			background: #C3C3C3;
+			background: #6FB873;
 			border-radius: 14px 14px 0 0 !important;
 			padding: 0 !important;
 	        width: 100%;
 			padding-top: 3px !important;
 			margin-top: 0 !important;
-			color: #000;
+			color: #fff;
 		}
 		.depois p {
-			background: #C3C3C3;
+			background: #6FB873;
 			border-radius: 14px 14px 0 0 !important;
 			padding: 0 !important;
 			padding-top: 3px !important;
 			width: 100%;
 			margin-top: 0 !important;
-			color: #000;
+			color: #fff;
 		}
 		.depois img {
 			border-radius: 0 0 14px 14px !important;
 			object-fit: contain;
-			border: 2px solid #C3C3C3;
+			border: 2px solid #4A7C59;
 			height: 150px !important;
 		}
 		.textosobre {
@@ -1281,13 +1278,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		containergaleriaservicos.style.backgroundSize = '';
 		containergaleriaservicos.style.borderColor = '';
 		containergaleriaservicos.style.color = '';
-		antes.style.color = '';
-		depois.style.color = '';
-		antesp.style.background = '';
-		depoisp.style.background = '';
-		depoisimg.style.borderColor = '';
-		antesimg.style.borderColor = '';
-		imgetextosantesedepois.classList.remove('temaclaro');
 		textomain2todosp.forEach((p) => {
 			p.style.color = '';
 		});
@@ -1334,13 +1324,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		containergaleriaservicos.style.backgroundRepeat = 'no-repeat';
 		containergaleriaservicos.style.borderColor = '#C0C0C0';
 		containergaleriaservicos.style.color = '#000';
-		depois.style.color = '#fff';
-		antes.style.color = '#fff';
-		antesp.style.background = 'rgba(0,0,0,0.5)';
-		depoisp.style.background = 'rgba(0,0,0,0.5)';
-		depoisimg.style.borderColor = 'rgba(0,0,0,0.5)';
-		antesimg.style.borderColor = 'rgba(0,0,0,0.5)';
-		imgetextosantesedepois.classList.add('temaclaro');
 		textomain2todosp.forEach((p) => {
 			p.style.color = '#0F0F0F';
 		});
