@@ -1279,6 +1279,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textosobre.style.background = '';
 		textosobre.style.color = '';
 		localStorage.setItem('tema', 'escuro');
+		localStorage.removeItem('tema', 'claro');
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizarfundo.classList.add('temaclaro');
@@ -1321,6 +1322,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textosobre.style.background = 'linear-gradient(#fff, #fff) padding-box, linear-gradient(45deg, #4A7C59, #6FB873) border-box';
 		textosobre.style.color = '#000';
 		localStorage.setItem('tema', 'claro');
+		localStorage.removeItem('tema', 'escuro');
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
