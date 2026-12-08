@@ -722,9 +722,9 @@
 			backdrop-filter: blur(10px);
 			border-radius: 14px;
 			gap: 15px;
-			padding: 5px;
 			border: 2px solid rgba(255,255,255,0.45);
 			position: relative;
+			transition: padding 0.5s ease-out;
 			align-self: center;
 		}
 		.quemebutton {
@@ -1278,10 +1278,12 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			jardineiro.style.display = 'flex';
 			quemebutton.textContent = 'X';
 			quemebutton.style.top = '10px';
+			containerjardineiro.style.padding = '5px';
 		} else {
 			jardineiro.style.display = 'none';
 			quemebutton.textContent = '>';
 			quemebutton.style.top = '';
+			containerjardineiro.style.padding = '';
 		}
 	}
 	fecharjanelapersonalizarfundo.onclick = function() {
