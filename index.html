@@ -1256,14 +1256,17 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const oquefacodiv = document.getElementById('oquefacodiv');
 	const quemebutton = document.querySelector('.quemebutton');
 	const jardineiro = document.getElementById('jardineiro');
+	const containerjardineiro = document.getElementById('containerjardineiro');
 
 	quemebutton.onclick = function() {
 		if (jardineiro.style.display === 'none') {
 			jardineiro.style.display = 'flex';
 			quemebutton.textContent = 'X';
+			containerjardineiro.style.width = '80%';
 		} else {
 			jardineiro.style.display = 'none';
 			quemebutton.textContent = 'v';
+			containerjardineiro.style.width = '';
 		}
 	}
 	fecharjanelapersonalizarfundo.onclick = function() {
