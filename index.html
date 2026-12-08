@@ -715,7 +715,9 @@
 		#containerjardineiro {
 			display: flex;
 			flex-direction: row;
-			background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1)), url('fundorocadeiras.png');
+			background: url('fundorocadeiras.png'), linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1));
+			background-size: cover, auto auto;
+            background-repeat: no-repeat;
 			-webkit-backdrop-filter: blur(10px);
 			backdrop-filter: blur(10px);
 			border-radius: 14px;
