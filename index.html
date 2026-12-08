@@ -48,7 +48,7 @@
 			text-align: center;
 		}
 		.janu {
-          border-radius: 14px;
+          border-radius: 14px !important;
 		width: fit-content;
 			height: 200px;
 		  object-fit: contain;
@@ -714,7 +714,19 @@
 			backdrop-filter: blur(10px);
 			border-radius: 14px;
 			gap: 5px;
+			position: relative;
 			align-self: center;
+		}
+		.quemebutton {
+			font-weight: bolder;
+			position: absolute;
+			right: 10px;
+			bottom: 10px;
+			width: 32px;
+			height: 32px;
+			border-radius: 999px;
+			background: rgba(0,0,0,0.3);
+			border: 2px solid rgba(255,255,255,0.3);
 		}
 		#jardineiro img {
 			height: 55px;
@@ -729,7 +741,7 @@
 			color: #fff;
 		}
 		#jardineiro {
-			display: flex;
+			display: none;
 			flex-direction: column;
 			align-items: center;
 			justify-content: center;
@@ -738,6 +750,7 @@
 			margin-right: 0;
 			border-radius: 0 14px 14px 0;
 			padding-right: 5px;
+			transition: display 0.5s allow-discrete;
 		}
 		.personalizarfundo {
 	       background-color: #303134;
@@ -1012,6 +1025,7 @@
 	<div class="textomain1">
 	<h2>Seu jardim bem cuidado, do jeitinho que você merece!</h2>
 	<div id="containerjardineiro">
+	<button class="quemebutton">?</button>
 	<img class="janu" src="roçandograma.jpg" alt="Januário roçando grama">
 		<div id="jardineiro">
 	<p>Januário, jardineiro da</p>
@@ -1237,6 +1251,16 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const textosobre = document.querySelector('.textosobre');
 	const localdiv = document.getElementById('localdiv');
 	const oquefacodiv = document.getElementById('oquefacodiv');
+	const quemebutton = document.querySelector('.quemebutton');
+	const jardineiro = document.getElementById('jardineiro');
+
+	quemebutton.onclick = function() {
+		if (jardineiro.style.display === 'none') {
+			jardineiro.style.display = 'flex';
+		} else {
+			jardineiro.style.display = 'none';
+		}
+	}
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
