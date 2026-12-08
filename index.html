@@ -708,7 +708,7 @@
 		}
 		#containerjardineiro {
 			display: flex;
-			flex-direction: column;
+			flex-direction: row;
 			background-color: rgba(255,255,255,0.1);
 			-webkit-backdrop-filter: blur(10px);
 			backdrop-filter: blur(10px);
@@ -1029,7 +1029,7 @@
 	<div class="textomain1">
 	<h2>Seu jardim bem cuidado, do jeitinho que você merece!</h2>
 	<div id="containerjardineiro">
-	<button class="quemebutton">v</button>
+	<button class="quemebutton">></button>
 	<img class="janu" src="roçandograma.jpg" alt="Januário roçando grama">
 		<div id="jardineiro">
 	<p>Januário, jardineiro da</p>
@@ -1264,10 +1264,12 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			jardineiro.style.display = 'flex';
 			quemebutton.textContent = 'X';
 			containerjardineiro.style.padding = '30px';
+			quemebutton.style.top = '10px';
 		} else {
 			jardineiro.style.display = 'none';
-			quemebutton.textContent = 'v';
+			quemebutton.textContent = '>';
 			containerjardineiro.style.padding = '';
+			quemebutton.style.top = '';
 		}
 	}
 	fecharjanelapersonalizarfundo.onclick = function() {
