@@ -1028,7 +1028,7 @@
 	<div class="textomain1">
 	<h2>Seu jardim bem cuidado, do jeitinho que você merece!</h2>
 	<div id="containerjardineiro">
-	<button class="quemebutton">?</button>
+	<button class="quemebutton">↓</button>
 	<img class="janu" src="roçandograma.jpg" alt="Januário roçando grama">
 		<div id="jardineiro">
 	<p>Januário, jardineiro da</p>
@@ -1260,6 +1260,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	quemebutton.onclick = function() {
 		if (jardineiro.style.display === 'none') {
 			jardineiro.style.display = 'flex';
+			quemebutton.textContent = 'X';
 		} else {
 			jardineiro.style.display = 'none';
 		}
