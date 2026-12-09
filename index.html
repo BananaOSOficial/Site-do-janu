@@ -930,7 +930,7 @@
 			padding: 15px;
 			border-radius: 14px;
 			position: relative;
-		    background: url('Fundo.png'), linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
+		    background: url('Fundotemadark.png'), linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
 			-webkit-backdrop-filter: blur(10px);
 			backdrop-filter: blur(10px);
 			background-size: contain, auto auto;
@@ -1292,7 +1292,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
     const musicarelaxante = document.getElementById('musicarelaxante');
 
 	musicarelaxante.volume = 0.1;
-    musicarelaxante.play();
 	quemebutton.onclick = function() {
 		if (jardineiro.style.display === 'none' || jardineiro.style.display === '') {
 			jardineiro.style.display = 'flex';
@@ -1438,11 +1437,13 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		abrirmenubtn.classList.remove('selecionado');
 		menu.classList.remove('aberto');
 		abrirmenubtn.style.left = '5px';
+		musicarelaxante.play();
 	}
 	fecharjanelasobrenos.onclick = function() {
 		janelasobrenos.classList.remove('aberta');
 		svgdobotaofecharsbnos.style.fill = '#3A5F46';
 		document.body.style.overflow = '';
+		musicarelaxante.pause();
 	}
 	whatsappdiv.addEventListener('click', () => {
 		let numerojanu = '554498897882';
@@ -1456,12 +1457,14 @@ contato.onclick = function() {
   abrirmenubtn.style.left = '5px';
 	janelacontato.classList.add('aberta');
 	document.body.style.overflow = 'hidden';
+	musicarelaxante.play();
 }
 fecharjanelacontato.onclick = function() {
 	const svg = fecharjanelacontato.querySelector('svg path');
 	svg.style.fill = '#3A5F46';
 	janelacontato.classList.remove('aberta');
 	document.body.style.overflow = '';
+	musicarelaxante.pause();
 }
 abrirmenubtn.onclick = function() {
 	if (menu.classList.contains('aberto')) {
