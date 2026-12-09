@@ -1293,6 +1293,14 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
     const musicarelaxante = document.getElementById('musicarelaxante');
 
 	musicarelaxante.volume = 0.1;
+	document.addEventListener('visibilitychange', () => {
+		if (document.hidden) {
+			musicarelaxante.pause();
+			musicarelaxante.currentTime = 0;
+		} else {
+			musicarelaxante.play();
+		}
+	});
 	quemebutton.onclick = function() {
 		if (jardineiro.style.display === 'none' || jardineiro.style.display === '') {
 			jardineiro.style.display = 'flex';
