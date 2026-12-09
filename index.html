@@ -1300,7 +1300,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			musicarelaxante.load();
 		} else {
 			musicarelaxante.addEventListener('canplay', () => {
+			if (!document.hidden) {
 			musicarelaxante.play();
+			}
 	}, {once: true})
 		}
 	});
