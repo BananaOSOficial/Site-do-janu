@@ -1297,8 +1297,10 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		if (document.hidden) {
 			musicarelaxante.pause();
 			musicarelaxante.currentTime = 0;
+			musicarelaxante.load();
 		} else {
 			musicarelaxante.play();
+			musicarelaxante.load();
 		}
 	});
 	quemebutton.onclick = function() {
