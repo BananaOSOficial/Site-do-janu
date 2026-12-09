@@ -1105,7 +1105,7 @@
 	l0.707,0.707l7.071-7.071L30.284,6.665z"/>
 </svg>Personalizar fundo</button>
 <main>
-	<audio id="musicarelaxante" autoplay loop>
+	<audio id="musicarelaxante" loop>
 		<source src="musicarelaxante.mp3" type="audio/mpeg">
 	</audio>
 	<div class="topodomain">
@@ -1291,8 +1291,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const containerjardineiro = document.getElementById('containerjardineiro');
     const musicarelaxante = document.getElementById('musicarelaxante');
 
-	musicarelaxante.volume = 0.4;
-
+	musicarelaxante.volume = 0.1;
+    musicarelaxante.play();
 	quemebutton.onclick = function() {
 		if (jardineiro.style.display === 'none' || jardineiro.style.display === '') {
 			jardineiro.style.display = 'flex';
