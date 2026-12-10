@@ -373,6 +373,12 @@
 			text-align: center;
 			overflow: auto;
 		}
+		#janelasobrenos.temaclaro::-webkit-scrollbar-track {
+			background: rgb(255,255,255);
+		}
+		#janelasobrenos::-webkit-scrollbar-scrollbar-track {
+			background: rgb(0,0,0);
+		}
 		#janelasobrenos:after {
 			content: "";
 			width: 170px;
@@ -1350,6 +1356,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textoluiz.style.color = '';
 		textojanu.style.background = '';
 		textojanu.style.color = '';
+		janelasobrenos.classList.remove('temaclaro');
 		localdiv.classList.remove('temaclaro');
 		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
@@ -1393,6 +1400,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textojanu.style.background = 'rgba(255,255,255,0.5)';
 		textojanu.style.color = '#000';
 		localdiv.classList.add('temaclaro');
+		janelasobrenos.classList.add('temaclaro');
 		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
 		}
