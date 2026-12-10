@@ -745,30 +745,9 @@
 			gap: 15px;
 			border: 2px solid rgba(255,255,255,0.45);
 			position: relative;
-			transition: padding 0.5s ease-out;
+			padding: 5px;
 			align-self: center;
 			box-shadow: 0 0 5px #000;
-		}
-		.quemebutton {
-			font-weight: bolder;
-			font-size: large;
-			position: absolute;
-			right: 10px;
-			bottom: 10px;
-			width: 32px;
-			height: 32px;
-			border-radius: 999px;
-			background: rgba(0,0,0,0.4);
-			border: 2px solid rgba(255,255,255,0.3);
-			color: #fff;
-			backdrop-filter: blur(10px);
-			-webkit-backdrop-filter: blur(10px);
-			transition: transform 0.5s ease, top 0.5s ease-out;
-		}
-		.quemebutton:hover {
-			color: rgba(255,255,255,0.3);
-			box-shadow: 0 0 5px rgba(255,255,255,0.3);
-			transform: scale(1.05);
 		}
 		#jardineiro img {
 			height: 55px;
@@ -1109,7 +1088,6 @@
 	<div class="textomain1">
 	<h2>Seu jardim bem cuidado, do jeitinho que você merece!</h2>
 	<div id="containerjardineiro">
-	<button class="quemebutton">></button>
 	<img class="janu" src="roçandograma.jpg" alt="Januário roçando grama">
 		<div id="jardineiro">
 	<p>Januário, jardineiro da</p>
@@ -1281,22 +1259,6 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const textosobre = document.querySelector('.textosobre');
 	const localdiv = document.getElementById('localdiv');
 	const oquefacodiv = document.getElementById('oquefacodiv');
-	const quemebutton = document.querySelector('.quemebutton');
-	const jardineiro = document.getElementById('jardineiro');
-	const containerjardineiro = document.getElementById('containerjardineiro');
-	quemebutton.onclick = function() {
-		if (jardineiro.style.display === 'none' || jardineiro.style.display === '') {
-			jardineiro.style.display = 'flex';
-			quemebutton.textContent = 'X';
-			quemebutton.style.top = '10px';
-			containerjardineiro.style.padding = '5px';
-		} else {
-			jardineiro.style.display = 'none';
-			quemebutton.textContent = '>';
-			quemebutton.style.top = '';
-			containerjardineiro.style.padding = '';
-		}
-	}
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
