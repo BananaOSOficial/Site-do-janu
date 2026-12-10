@@ -556,10 +556,6 @@
 			width: 90%;
 			top: 50%;
 			left: 50%;
-			background: rgba(0,0,0,0.8);
-			border: 2px solid #6FB873;
-			box-shadow: 0 0 14px rgba(0,0,0,0.5);
-			backdrop-filter: blur(10px);
 			padding: 10px;
 			border-radius: 14px;
 		}
@@ -1080,6 +1076,24 @@
 			height: 32px;
 			margin-bottom: 10px;
 		}
+		#textojanu {
+			background: rgba(0,0,0,0.8);
+			border: 2px solid #6FB873;
+			border-radius: 14px;
+            padding: 10px;
+			-webkit-backdrop-filter: blur(10px);
+			backdrop-filter: blur(10px);
+			margin-top: 10px;
+		}
+		.textoluiz {
+			background: rgba(0,0,0,0.8);
+			border: 2px solid #6FB873;
+			border-radius: 14px;
+			padding: 10px;
+			-webkit-backdrop-filter: blur(10px);
+			backdrop-filter: blur(10px);
+			margin-top: 10px;
+		}
 	</style>
 </head>
 <body>
@@ -1193,6 +1207,7 @@
 		</svg></button>
 	</div>
 	<div class="textosobre">
+		<div id="textojanu">
 	<div id="h2quemejanueimg">
 	<img src="quemejanu.png">
 	<h2>Quem é Januário?</h2>
@@ -1202,11 +1217,14 @@
 	<p class="contecomjanup">Conte com ele para cuidar do seu jardim!</p>
 	<img src="rocadeira.png">
 	</div>
+		</div>
+		<div class="textoluiz">
 	<div id="desenvolvedorimgeh2">
 		<img src="luiz.png">
 	<h2>Quem é o desenvolvedor do site?</h2>
 	</div>
 	<p>O site foi projetado e feito do zero por <span class="nomedesenvolvedor">Luiz&nbsp;Fernando</span>, de 16 anos. O site foi feito como forma de aprender mais sobre programação e ajudar o Januário a chegar a mais clientes.</p>
+	</div>
 	</div>
 </div>
 <div id="janelacontato">
@@ -1274,7 +1292,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const imgetextosantesedepois = document.querySelector('.imgetextosantesedepois');
 	const textomain2 = document.querySelector('.textomain2');
 	const textomain2todosp = textomain2.querySelectorAll('p');
-	const textosobre = document.querySelector('.textosobre');
+	const textoluiz = document.querySelector('.textoluiz');
+	const textojanu = document.getElementById('textojanu');
 	const localdiv = document.getElementById('localdiv');
 	const oquefacodiv = document.getElementById('oquefacodiv');
 	fecharjanelapersonalizarfundo.onclick = function() {
@@ -1314,8 +1333,10 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textomain2todosp.forEach((p) => {
 			p.style.color = '';
 		});
-		textosobre.style.background = '';
-		textosobre.style.color = '';
+		textoluiz.style.background = '';
+		textoluiz.style.color = '';
+		textojanu.style.background = '';
+		textojanu.style.color = '';
 		localdiv.classList.remove('temaclaro');
 		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
@@ -1354,8 +1375,10 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		textomain2todosp.forEach((p) => {
 			p.style.color = '#0F0F0F';
 		});
-		textosobre.style.background = 'rgba(255,255,255,0.5)';
-		textosobre.style.color = '#000';
+		textoluiz.style.background = 'rgba(255,255,255,0.5)';
+		textoluiz.style.color = '#000';
+		textojanu.style.background = 'rgba(255,255,255,0.5)';
+		textojanu.style.color = '#000';
 		localdiv.classList.add('temaclaro');
 		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
