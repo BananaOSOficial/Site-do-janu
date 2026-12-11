@@ -1341,9 +1341,9 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const observador = new IntersectionObserver(entries => {
 		entries.forEach(entry => {
 			if (entry.isIntersecting) {
-				personalizarfundo.style.bottom = '90px';
+				personalizarfundo.style.display = "none";
 			} else {
-				personalizarfundo.style.bottom = '10px';
+				personalizarfundo.style.display = "flex";
 			}
 		})
 		}, {
