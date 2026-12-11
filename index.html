@@ -801,8 +801,8 @@
 		   display: flex;
 		   border-radius: 999px;
 			position: fixed;
-			left: 10px;
-			bottom: 50px;
+			right: 10px;
+			bottom: 10px;
 			color: #fff;
 			padding: 10px;
 			border: 1px solid rgba(255,255,255,0.35);
@@ -1352,6 +1352,19 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const textojanu = document.getElementById('textojanu');
 	const localdiv = document.getElementById('localdiv');
 	const oquefacodiv = document.getElementById('oquefacodiv');
+	const rodape = document.querySelector('.rodape');
+	
+	const observador = new IntersectionObserver((entries => {
+		entries.forEach((entry => {
+			if (entry.isIntersecting) {
+				personalizarfundo.style.bottom = '70px';
+			} else {
+				personalizarfundo.style.bottom = '10px';
+			}
+		})
+		}, {
+		threshold: 0;
+	});
 	fecharjanelapersonalizarfundo.onclick = function() {
 		janelapersonalizarfundo.classList.remove('aberta');
 		body.style.overflow = '';
