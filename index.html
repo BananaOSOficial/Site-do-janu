@@ -1166,6 +1166,7 @@
 			align-items: center;
 			height: 100%;
 			justify-content: flex-end;
+			padding-left: 10px;
 		}
 		#instaluizcontainer {
 			display: flex;
@@ -1429,7 +1430,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const observador = new IntersectionObserver(entries => {
 		entries.forEach(entry => {
 			if (entry.isIntersecting) {
-				personalizarfundo.style.bottom = '80px';
+				personalizarfundo.style.bottom = '90px';
 			} else {
 				personalizarfundo.style.bottom = '10px';
 			}
