@@ -1354,7 +1354,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const oquefacodiv = document.getElementById('oquefacodiv');
 	const rodape = document.querySelector('.rodape');
 	
-	const observador = new IntersectionObserver((entries => {
+	const observador = new IntersectionObserver(entries => {
 		entries.forEach(entry => {
 			if (entry.isIntersecting) {
 				personalizarfundo.style.bottom = '70px';
