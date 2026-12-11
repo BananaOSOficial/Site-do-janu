@@ -247,49 +247,6 @@
 		  width: 32px;
 		  height: 32px;
 	  }
-	  #janelacontato {
-		  display: flex;
-		  flex-direction: column;
-		  position: fixed;
-		  top: 0;
-		  left: 0;
-		  width: 100dvw;
-		  background: url("Jardim2.jpg");
-		  background-size: cover;
-		  background-repeat: no-repeat;
-		  height: 100dvh;
-      z-index: 102;
-		  opacity: 0;
-		  transform: translateY(-110%);
-		  color: #fff;
-		  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-	  }
-	  .headerjanelacontato {
-          position: relative;
-          width: 100%;
-          padding-bottom: 5px;
-		  height: 50px;
-		  color: #fff;
-		  align-self: center;
-          background: linear-gradient(90deg, #4A7C59, #6FB873);
-		  background-repeat: no-repeat;
-		  border-bottom: 2px solid #3A5F46;
-		  border-radius: 0 0 5px 5px;
-		  box-shadow: 0 0 5px #3A5F46;
-	  }
-		#janelacontato p {
-			background-color: rgba(165,214,167, 0.5);
-			padding: 10px;
-			align-self: center;
-			backdrop-filter: blur(10px);
-			-webkit-backdrop-filter: blur(10px);
-			border-radius: 14px;
-			width: fit-content;
-		}
-	  #janelacontato.aberta {
-		  transform: translateY(0);
-		  opacity: 1;
-	  }
 	  #whatsapp {
 		  display: flex;
 		  align-items: center;
@@ -325,28 +282,6 @@
 	  #whatsapp svg path {
 		  fill: #fff;
 	  }
-	  .fecharjanelacontato {
-		  position: absolute;
-		  top: 50%;
-		  left: 5px;
-		  background: transparent;
-		  width: 32px;
-		  height: 32px;
-      z-index: 100;
-		  transform: translateY(-50%);
-		  border: none;
-	  }
-	  .fecharjanelacontato svg {
-		  width: 32px;
-		  height: 32px;
-	  }
-	  .fecharjanelacontato svg path {
-		  transition: fill 0.05s ease;
-      fill: #fff;
-	  }
-		.fecharjanelacontato:hover svg path {
-			fill: #446F52;
-		}
 		#janelasobrenos {
 			height: 100dvh;
 			width: 100dvw;
@@ -680,10 +615,7 @@
 			border: 2px solid #3A5F46;
 			width: fit-content;
 			height: fit-content;
-			top: 66%;
 			align-self: center;
-			left: 50%;
-			transform: translate(-50%, -50%);
 			padding: 10px;
 		}
 		.containercontato h2 {
