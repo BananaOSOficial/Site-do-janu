@@ -1322,9 +1322,6 @@
 <script>
 const abrirmenubtn = document.getElementById('abrirmenubtn');
 const menu = document.querySelector('.menu');
-const contato = document.querySelector('.contato');
-const janelacontato = document.getElementById('janelacontato');
-const fecharjanelacontato = document.querySelector('.fecharjanelacontato');
 const whatsappdiv = document.getElementById('whatsapp');
 const janelasobrenos = document.getElementById('janelasobrenos');
 const sobre = document.getElementById('sobre');
@@ -1360,6 +1357,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 	const rodape = document.querySelector('.rodape');
 	const instaluiz = document.querySelector('.instaluiz');
 	const instajanu = document.getElementById('instajanu');
+	const containercontato = document.querySelector('.containercontato');
 	instajanu.addEventListener('click', () => {
 		window.open('https://www.instagram.com/janu_nuu?lqvp=eDEwNnlpOW94OXJq', '_blank');
 	});
@@ -1412,6 +1410,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		containergaleriaservicos.style.backgroundSize = '';
 		containergaleriaservicos.style.borderColor = '';
 		containergaleriaservicos.style.color = '';
+		containercontato.style.background = '';
+		containercontato.style.color = '';
 		textomain2todosp.forEach((p) => {
 			p.style.color = '';
 		});
@@ -1455,6 +1455,8 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		containergaleriaservicos.style.backgroundRepeat = 'no-repeat';
 		containergaleriaservicos.style.borderColor = '#C0C0C0';
 		containergaleriaservicos.style.color = '#000';
+		containercontato.style.background = '#A5D6A7';
+		containercontato.style.color = '#4A7C59';
 		textomain2todosp.forEach((p) => {
 			p.style.color = '#0F0F0F';
 		});
