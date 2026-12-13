@@ -716,7 +716,7 @@
 			border-radius: 0 14px 14px 0;
 			padding-right: 5px;
 		}
-		.personalizarfundo {
+		.personalizartema {
 	       background-color: #303134;
 		   display: flex;
 		   border-radius: 999px;
@@ -733,20 +733,20 @@
 			font-weight: bold;
 			transition: background-color 0.35s ease, background-image 0.35s ease;
 		}
-		.personalizarfundo:hover {
+		.personalizartema:hover {
 			background-image: linear-gradient(90deg, #30363D, #303134);
 		}
-		.personalizarfundo.temaclaro {
+		.personalizartema.temaclaro {
 			background-color: #203323;
 			border-color: #4A7C59;
 		}
-		.personalizarfundo:hover.temaclaro {
+		.personalizartema:hover.temaclaro {
 			background-image: linear-gradient(90deg, #203323, #15211a);
 		}
-		.personalizarfundo svg path {
+		.personalizartema svg path {
 			fill: #fff;
 		}
-		#janelapersonalizarfundo {
+		#janelapersonalizartema {
 			display: flex;
 			flex-direction: column;
 			align-items: center;
@@ -764,21 +764,21 @@
 			transition: transform 0.35s ease, top 0.35s ease, background 0.35s ease;
 			z-index: 20;
 		}
-		#janelapersonalizarfundo.temaclaro {
+		#janelapersonalizartema.temaclaro {
 			background: linear-gradient(#E0E0E0, #F0F0F0) padding-box, linear-gradient(90deg, #4A7C59, #6FB873) border-box;
 		}
-		#janelapersonalizarfundo h2 {
+		#janelapersonalizartema h2 {
 			color: #fff;
 			text-shadow: none;
 		}
-		#janelapersonalizarfundo.temaclaro h2 {
+		#janelapersonalizartema.temaclaro h2 {
 			color: #000;
 		}
-		#janelapersonalizarfundo.aberta {
+		#janelapersonalizartema.aberta {
 			transform: translate(-50%, -50%);
 			top: 50%;
 		}
-		#headerjanelapersonalizarfundo {
+		#headerjanelapersonalizartema {
 			position: absolute;
 			background: linear-gradient(90deg, #4A7C59, #6FB873);
 			width: 100%;
@@ -787,14 +787,14 @@
 			border-radius: 10px 10px 0 0;
 			padding-bottom: 10px;
 		}
-		#headerjanelapersonalizarfundo h2 {
+		#headerjanelapersonalizartema h2 {
 			position: absolute;
 			color: #fff !important;
 			top: 50%;
 			left: 50%;
 			transform: translate(-50%, -50%);
 		}
-		.fecharjanelapersonalizarfundo {
+		.fecharjanelapersonalizartema {
 			position: absolute;
 			top: 50%;
 			width: 32px;
@@ -804,7 +804,7 @@
 			transform: translateY(-50%);
 			align-items: center;
 		}
-		.fecharjanelapersonalizarfundo svg {
+		.fecharjanelapersonalizartema svg {
 			width: 32px;
 			height: 32px;
 		}
@@ -1243,7 +1243,7 @@
 	</div>
 	</div>
 </main>
-	<button class="personalizarfundo"><svg version="1.1" id="Uploaded to svgrepo.com" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+	<button class="personalizartema"><svg version="1.1" id="Uploaded to svgrepo.com" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
 	 width="16px" height="16px" viewBox="0 0 32 32" xml:space="preserve">
 <style type="text/css">
 	.sharpcorners_een{fill:#15211a;}
@@ -1251,7 +1251,7 @@
 <path class="sharpcorners_een" d="M30.284,6.665l-7.778,7.778l-4.243-4.243l-6.364,6.364l0.707,0.707l5.657-5.657l3.536,3.536
 	L7.657,29.293L4.121,30l-0.707-0.707L2.707,30L2,29.293l0.707-0.707L2,27.879l0.707-3.536l8.485-8.485l-0.707-0.707l7.071-7.071
 	l0.707,0.707l7.071-7.071L30.284,6.665z"/>
-	</svg>Personalizar fundo</button>
+	</svg>Personalizar tema</button>
 	<div class="rodape">
 		<div id="logoedireitoautoral">
 		<img src="logo.png">
@@ -1284,10 +1284,10 @@
 	  Conheça-nos</button>
 	  </div>
 </div>
-	<div id="janelapersonalizarfundo">
-		<div id="headerjanelapersonalizarfundo">
+	<div id="janelapersonalizartema">
+		<div id="headerjanelapersonalizartema">
 		<h2>Personalizar fundo</h2>
-		<button class="fecharjanelapersonalizarfundo"><svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<button class="fecharjanelapersonalizartema"><svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM8.96963 8.96965C9.26252 8.67676 9.73739 8.67676 10.0303 8.96965L12 10.9393L13.9696 8.96967C14.2625 8.67678 14.7374 8.67678 15.0303 8.96967C15.3232 9.26256 15.3232 9.73744 15.0303 10.0303L13.0606 12L15.0303 13.9696C15.3232 14.2625 15.3232 14.7374 15.0303 15.0303C14.7374 15.3232 14.2625 15.3232 13.9696 15.0303L12 13.0607L10.0303 15.0303C9.73742 15.3232 9.26254 15.3232 8.96965 15.0303C8.67676 14.7374 8.67676 14.2625 8.96965 13.9697L10.9393 12L8.96963 10.0303C8.67673 9.73742 8.67673 9.26254 8.96963 8.96965Z" fill="#fff"/>
 		</svg></button>
 		</div>
@@ -1339,13 +1339,13 @@ const janelasobrenos = document.getElementById('janelasobrenos');
 const sobre = document.getElementById('sobre');
 const fecharjanelasobrenos = document.getElementById('fecharjanelasobrenos');
 const svgdobotaofecharsbnos = fecharjanelasobrenos.querySelector('svg path');
-const personalizarfundo = document.querySelector('.personalizarfundo');
-const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo');
+const personalizartema = document.querySelector('.personalizartema');
+const janelapersonalizartema = document.getElementById('janelapersonalizartema');
 	const btnsmenu = menu.querySelectorAll('button');
     const lightbutton = document.querySelector('.light');
 	const darkbutton = document.querySelector('.dark');
 	const body = document.body;
-	const fecharjanelapersonalizarfundo = document.querySelector('.fecharjanelapersonalizarfundo');
+	const fecharjanelapersonalizartema = document.querySelector('.fecharjanelapersonalizartema');
 	const textomain1 = document.querySelector('.textomain1');
 	const informacoes = document.querySelector('.informacoes');
 	const ptextomain1 = textomain1.querySelector(':scope > p');
@@ -1388,17 +1388,17 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		threshold: 0
 	});
 	observador.observe(rodape);
-	fecharjanelapersonalizarfundo.onclick = function() {
-		janelapersonalizarfundo.classList.remove('aberta');
+	fecharjanelapersonalizartema.onclick = function() {
+		janelapersonalizartema.classList.remove('aberta');
 		body.style.overflow = '';
 	}
-	personalizarfundo.onclick = function() {
-		janelapersonalizarfundo.classList.add('aberta');
+	personalizartema.onclick = function() {
+		janelapersonalizartema.classList.add('aberta');
 		body.style.overflow = 'hidden';
 	}
 	const temasalvonolocalstorage = localStorage.getItem('tema');
 	darkbutton.onclick = function() {
-		janelapersonalizarfundo.classList.remove('temaclaro');
+		janelapersonalizartema.classList.remove('temaclaro');
 		body.style.background = '';
 		menu.style.background = '';
 		btnsmenu.forEach((button) => {
@@ -1409,7 +1409,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			button.style.borderColor = '';
 			button.style.color = '';
 		});
-		personalizarfundo.classList.remove('temaclaro');
+		personalizartema.classList.remove('temaclaro');
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
 		informacoes.style.background = '';
@@ -1439,7 +1439,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 		}
 	}
 	lightbutton.onclick = function() {
-		janelapersonalizarfundo.classList.add('temaclaro');
+		janelapersonalizartema.classList.add('temaclaro');
 		body.style.background = "linear-gradient(rgba(46,125,50,0.6), rgba(46,125,50,0.6)), url('Jardim2.jpg')";
 		body.style.backgroundSize = 'auto auto, cover';
 		body.style.backgroundRepeat = 'no-repeat';
@@ -1452,7 +1452,7 @@ const janelapersonalizarfundo = document.getElementById('janelapersonalizarfundo
 			button.style.borderColor = '#303134';
 			button.style.color = '#000';
 		});
-		personalizarfundo.classList.add('temaclaro');
+		personalizartema.classList.add('temaclaro');
 		lightbutton.style.transform = 'scale(1.1)';
 		darkbutton.style.transform = 'scale(1)';
 		informacoes.style.background = "url('Fundotemaclaro.png'), linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8))";
