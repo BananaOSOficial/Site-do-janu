@@ -1679,11 +1679,13 @@ abrirmenubtn.onclick = function() {
 	if (menu.classList.contains('aberto')) {
 	abrirmenubtn.style.left = '5px';
 	abrirmenubtn.style.top = '50%';
+	abrirmenubtn.style.transform = 'translateX(-50%)';
 	menu.classList.remove('aberto');
   abrirmenubtn.classList.remove('selecionado');
 } else {
 	abrirmenubtn.style.left = '210px';
 	abrirmenubtn.style.top = '10px';
+	abrirmenubtn.style.transform = 'translateX(0)';
 	menu.classList.add('aberto');
   abrirmenubtn.classList.add('selecionado');
 }
