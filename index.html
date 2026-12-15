@@ -234,7 +234,7 @@
 		  align-items: center;
 		  border-radius: 10px;
       z-index: 100;
-		  transition: background 0.35s ease, left 0.35s ease, top 0.35s ease;
+		  transition: background 0.35s ease, left 0.35s ease;
     }
 	  #abrirmenubtn:hover {
 		  background: linear-gradient(#6FB873);
@@ -1684,7 +1684,7 @@ abrirmenubtn.onclick = function() {
   abrirmenubtn.classList.remove('selecionado');
 } else {
 	abrirmenubtn.style.left = '210px';
-	abrirmenubtn.style.top = '10px';
+	abrirmenubtn.style.top = '5px';
 	abrirmenubtn.style.transform = 'translateY(0)';
 	menu.classList.add('aberto');
   abrirmenubtn.classList.add('selecionado');
