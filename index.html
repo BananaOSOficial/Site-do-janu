@@ -234,7 +234,7 @@
 		  align-items: center;
 		  border-radius: 999px;
       z-index: 100;
-		  transition: background 0.35s ease, left 0.35s ease;
+		  transition: background 0.35s ease, left 0.35s ease, top 0.35s ease;
     }
 	  #abrirmenubtn:hover {
 		  background: linear-gradient(#6FB873);
@@ -1678,10 +1678,12 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 abrirmenubtn.onclick = function() {
 	if (menu.classList.contains('aberto')) {
 	abrirmenubtn.style.left = '5px';
+	abrirmenubtn.style.top = '50%';
 	menu.classList.remove('aberto');
   abrirmenubtn.classList.remove('selecionado');
 } else {
 	abrirmenubtn.style.left = '210px';
+	abrirmenubtn.style.top = '10px';
 	menu.classList.add('aberto');
   abrirmenubtn.classList.add('selecionado');
 }
