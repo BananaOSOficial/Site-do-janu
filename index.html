@@ -1676,7 +1676,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 
 	const SUPABASE_URL = 'https://stpjlerjvwjblewvgdqs.supabase.co';
 	const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0cGpsZXJqdndqYmxld3ZnZHFzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjI4ODQsImV4cCI6MjExMzAzODg4NH0.z1nOnrsO_wGnVlBc2OKzmoCPd0YyGn3nx-DMjPkDTy4';
-	const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+	const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 	const estrelas = document.querySelectorAll('.estrelas span');
     const inputavaliacao = document.getElementById('inputavaliacao');
 	estrelas.forEach((estrela) => {
@@ -1702,7 +1702,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		listaavaliacoes.appendChild(card);
 	}
 	async function carregaravaliacoes() {
-		const { data, error } = await supabase 
+		const { data, error } = await db 
 			.from('Avaliações')
 		    .select('nome, nota, comentario');
 		
@@ -1721,7 +1721,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			alert('Coloque uma nota');
 			return;
 		}
-		const { data, error } = await supabase 
+		const { data, error } = await db
 			.from('Avaliações')
 		    .insert({nome, nota, comentario: texto})
 		    .select()
