@@ -1690,7 +1690,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		});
 	});
 	});
-	async function renderizarAvaliacoes(av) {
+	function renderizarAvaliacoes(av) {
 		const card = modeloavaliacao.cloneNode(true);
 		const nomeusuario = card.querySelector('.nomeusuario');
 		nomeusuario.textContent = `${av.nome}:`
