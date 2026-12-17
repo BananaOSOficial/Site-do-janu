@@ -1374,6 +1374,8 @@
 			justify-content: center;
 			width: 90%;
 			padding: 10px;
+			height: 500px;
+			overflow: auto;
 			align-self: center;
 			backdrop-filter: blur(10px);
 			-webkit-backdrop-filter: blur(10px);
@@ -1405,6 +1407,10 @@
 		}
 		#enviaravaliacao:hover {
 			background-color: #A5D6A7;
+		}
+		.notausuariodiv {
+			display: flex;
+			flex-direction: row;
 		}
 	</style>
 </head>
@@ -1495,8 +1501,10 @@
 	<div id="listaavaliacoes">
 		<h2>Lista das avaliações</h2>
 		<div class="modeloavaliacao">
+			<div class= "notausuariodiv">
 			<p>★</p>
 			<p class="notausuario"></p>
+			</div>
 			<p class="nomeusuario"></p>
 			<p class="avaliacaousuario"></p>
 		</div>
