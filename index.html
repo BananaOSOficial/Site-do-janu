@@ -1733,6 +1733,9 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		}
 		inputnome.value = "";
 		comentario.value = "";
+		estrelas.forEach((estrela) => {
+			estrela.classList.remove('ativa');
+	});
 		renderizarAvaliacoes(data);
 	}
 	carregaravaliacoes();
