@@ -1631,6 +1631,10 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const instaluiz = document.querySelector('.instaluiz');
 	const instajanu = document.getElementById('instajanu');
 	const containercontato = document.querySelector('.containercontato');
+	const enviaravaliacao = document.getElementById('enviaravaliacao');
+	const listaavaliacao = document.getElementById('listaavaliacao');
+	const modeloavaliacao = document.querySelector('.modeloavaliacao');
+	const inputnome = document.querySelector('.inputnome');
 	
 	const estrelas = document.querySelectorAll('.estrelas span');
     const inputavaliacao = document.getElementById('inputavaliacao');
@@ -1645,6 +1649,20 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		});
 	});
 	});
+	enviaravaliacao.onclick = function() {
+		if (comentario.value.trim() === "" && inputnome.value.trim() === "") {
+			alert('Preencha tudo');
+			return;
+		}
+      listaavaliacao.style.display = 'flex';
+	  const novomodeloavaliacao =  modeloavaliacao.cloneNode();
+	  novomodeloavaliacao.style.display = 'flex';
+	 const nomeusuariop = novomodeloavaliacao.querySelector('.nomeusuario');
+		nomeusuariop.textContent = inputnome.value + ":";
+		const avaliacaousuariop = novomodeloavaliacao.querySelector('.avaliacaousuario');
+		const comentario = document.querySelector('.comentario');
+		avaliacaousuariop.textContent = comentario.value;
+	}
 	instajanu.addEventListener('click', () => {
 		window.open('https://www.instagram.com/janu_nuu?lqvp=eDEwNnlpOW94OXJq', '_blank');
 	});
