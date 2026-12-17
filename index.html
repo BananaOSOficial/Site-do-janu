@@ -1628,6 +1628,7 @@
 	</div>
 	</div>
 </div>
+		<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const abrirmenubtn = document.getElementById('abrirmenubtn');
 const menu = document.querySelector('.menu');
@@ -1672,7 +1673,10 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const modeloavaliacao = document.querySelector('.modeloavaliacao');
 	const inputnome = document.querySelector('.inputnome');
 	const comentario = document.querySelector('.comentario');
-	
+
+	const SUPABASE_URL = 'https://stpjlerjvwjblewvgdqs.supabase.co';
+	const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0cGpsZXJqdndqYmxld3ZnZHFzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjI4ODQsImV4cCI6MjExMzAzODg4NH0.z1nOnrsO_wGnVlBc2OKzmoCPd0YyGn3nx-DMjPkDTy4';
+	window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 	const estrelas = document.querySelectorAll('.estrelas span');
     const inputavaliacao = document.getElementById('inputavaliacao');
 	estrelas.forEach((estrela) => {
@@ -1686,24 +1690,48 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		});
 	});
 	});
-	const notausuario = document.querySelector('.notausuario');
+	async function renderizarAvaliacoes(av) {
+		const card = modeloavaliacao.cloneNode(true);
+		const nomeusuario = card.querySelector('.nomeusuario');
+		nomeusuario.textContent = `${av.nome}:`
+		const avaliacaousuario = card.querySelector('.avaliacaousuario');
+		const notausuario = card.querySelector('.notausuario');
+		notausuario.textContent = `${av.nota}`;
+		avaliacaousuario.textContent = `${av.comentario}`;
+		listaavaliacoes.appendChild(card);
+	}
+	async function carregaravaliacoes() {
+		const { data, error } = await supabase 
+			.from('Avaliações')
+		    .select('nome, comentario')
+		    if (error || !data.length) return;
+		    data.forEach(renderizarAvaliacoes);
+	}
 	enviaravaliacao.onclick = function() {
-		if (comentario.value.trim() === "" && inputnome.value.trim() === "") {
+		const nome = inputnome.value.trim();
+		const texto = comentario.value.trim();
+		if (!texto || !nome) {
 			alert('Preencha tudo');
 			return;
 		}
-		if (inputavaliacao.value === "") {
+		const nota = Number(inputavaliacao.value);
+		if (!nota) {
 			alert('Coloque uma nota');
 		}
-		notausuario.textContent = inputavaliacao.value;
-	  const novomodeloavaliacao =  modeloavaliacao.cloneNode(true);
-	  novomodeloavaliacao.style.display = 'flex';
-	 const nomeusuariop = novomodeloavaliacao.querySelector('.nomeusuario');
-		nomeusuariop.textContent = inputnome.value + ":";
-		const avaliacaousuariop = novomodeloavaliacao.querySelector('.avaliacaousuario');
-		avaliacaousuariop.textContent = comentario.value;
-		listaavaliacoes.appendChild(novomodeloavaliacao);
+		const { data, error } = await supabase 
+			.from('Avaliações')
+		    .insert({nome, nota, comentario: texto})
+		    .select()
+	        .single();
+		if (error) {
+			alert('Erro ao enviar:' + error.message);
+			return;
+		}
+		inputnome.value = "";
+		comentario.value = "";
+		redenrizarAvaliacoes(data);
 	}
+	carregaravaliacoes();
 	instajanu.addEventListener('click', () => {
 		window.open('https://www.instagram.com/janu_nuu?lqvp=eDEwNnlpOW94OXJq', '_blank');
 	});
