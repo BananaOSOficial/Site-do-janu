@@ -1632,7 +1632,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const instajanu = document.getElementById('instajanu');
 	const containercontato = document.querySelector('.containercontato');
 	const enviaravaliacao = document.getElementById('enviaravaliacao');
-	const listaavaliacao = document.getElementById('listaavaliacao');
+	const listaavaliacoes = document.getElementById('listaavaliacoes');
 	const modeloavaliacao = document.querySelector('.modeloavaliacao');
 	const inputnome = document.querySelector('.inputnome');
 	const comentario = document.querySelector('.comentario');
@@ -1656,12 +1656,13 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			return;
 		}
       listaavaliacao.style.display = 'flex';
-	  const novomodeloavaliacao =  modeloavaliacao.cloneNode();
+	  const novomodeloavaliacao =  modeloavaliacao.cloneNode(true);
 	  novomodeloavaliacao.style.display = 'flex';
 	 const nomeusuariop = novomodeloavaliacao.querySelector('.nomeusuario');
 		nomeusuariop.textContent = inputnome.value + ":";
 		const avaliacaousuariop = novomodeloavaliacao.querySelector('.avaliacaousuario');
 		avaliacaousuariop.textContent = comentario.value;
+		listaavaliacoes.appendChild(novomodeloavaliacao);
 	}
 	instajanu.addEventListener('click', () => {
 		window.open('https://www.instagram.com/janu_nuu?lqvp=eDEwNnlpOW94OXJq', '_blank');
