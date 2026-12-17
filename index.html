@@ -1573,8 +1573,9 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			const nota = Number(estrela.dataset.nota);
 			inputavaliacao.value = nota;
 		estrelas.forEach((item) => {
-			item.classList.add('ativa');
+			item.classList.toggle('ativa',
 			Number(item.dataset.nota) <= nota;
+	);
 		});
 	});
 	});
