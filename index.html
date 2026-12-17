@@ -1303,6 +1303,35 @@
 			width: 50px;
 			height: 50px;
 		}
+		.avaliarservico {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			background: rgba(0,0,0,0.5);
+			border: 2px solid #4A7C59;
+			backdrop-filter: blur(10px);
+			-webkit-backdrop-filter: blur(10px);
+			justify-content: center;
+			align-self: center;
+			gap: 10px;
+            width: fit-content;
+			padding: 10px;
+		}
+		.estrelas {
+			display: flex;
+			flex-direction: row;
+			border-radius: 14px;
+			border: 1px solid yellow;
+			padding: 10px;
+		}
+		.estrelas span {
+			color: transparent;
+			-webkit-text-stroke: 1px #fff;
+		}
+		.estrelas span.ativa {
+			color: yellow;
+			-webkit-text-stroke: none;
+		}
 	</style>
 </head>
 <body>
@@ -1374,6 +1403,18 @@
 	</div>
 	</div>
 	</div>
+	</div>
+	<div class="avaliarservico">
+		<p>Avaliar meu serviço</p>
+		<div class="estrelas">
+			<span data-nota="1">★</span>
+			<span data-nota="2">★</span>
+			<span data-nota="3">★</span>
+			<span data-nota="4">★</span>
+			<span data-nota="5">★</span>
+		</div>
+		<input class="inputnome">
+		<input id="inputavaliacao">
 	</div>
 	<div id="entreemcontatodiv">
 		<svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1521,6 +1562,19 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const instaluiz = document.querySelector('.instaluiz');
 	const instajanu = document.getElementById('instajanu');
 	const containercontato = document.querySelector('.containercontato');
+	
+	const estrelas = document.querySelectorAll('.estrelas span');
+    const inputavaliacao = document.getElementById('inputavaliacao');
+	estrelas.forEach((estrela) => {
+		estrela.addEventListener('click', () => {
+			const nota = Number(estrela.dataset.nota);
+			inputavaliacao.value = nota;
+		estrelas.forEach((item) => {
+			item.classList.add('ativa');
+			Number(item.dataset.nota) <= nota;
+		});
+	});
+	});
 	instajanu.addEventListener('click', () => {
 		window.open('https://www.instagram.com/janu_nuu?lqvp=eDEwNnlpOW94OXJq', '_blank');
 	});
