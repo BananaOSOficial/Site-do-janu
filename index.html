@@ -1676,7 +1676,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 
 	const SUPABASE_URL = 'https://stpjlerjvwjblewvgdqs.supabase.co';
 	const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0cGpsZXJqdndqYmxld3ZnZHFzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjI4ODQsImV4cCI6MjExMzAzODg4NH0.z1nOnrsO_wGnVlBc2OKzmoCPd0YyGn3nx-DMjPkDTy4';
-	window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+	const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 	const estrelas = document.querySelectorAll('.estrelas span');
     const inputavaliacao = document.getElementById('inputavaliacao');
 	estrelas.forEach((estrela) => {
@@ -1698,16 +1698,18 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		const notausuario = card.querySelector('.notausuario');
 		notausuario.textContent = `${av.nota}`;
 		avaliacaousuario.textContent = `${av.comentario}`;
+		card.style.display = 'flex';
 		listaavaliacoes.appendChild(card);
 	}
 	async function carregaravaliacoes() {
 		const { data, error } = await supabase 
 			.from('Avaliações')
-		    .select('nome, comentario')
+		    .select('nome, nota, comentario');
+		
 		    if (error || !data.length) return;
 		    data.forEach(renderizarAvaliacoes);
 	}
-	enviaravaliacao.onclick = function() {
+	enviaravaliacao.onclick = async function() {
 		const nome = inputnome.value.trim();
 		const texto = comentario.value.trim();
 		if (!texto || !nome) {
@@ -1717,6 +1719,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		const nota = Number(inputavaliacao.value);
 		if (!nota) {
 			alert('Coloque uma nota');
+			return;
 		}
 		const { data, error } = await supabase 
 			.from('Avaliações')
@@ -1729,7 +1732,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		}
 		inputnome.value = "";
 		comentario.value = "";
-		redenrizarAvaliacoes(data);
+		renderizarAvaliacoes(data);
 	}
 	carregaravaliacoes();
 	instajanu.addEventListener('click', () => {
