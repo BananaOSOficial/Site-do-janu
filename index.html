@@ -1365,12 +1365,12 @@
 			-webkit-text-stroke: 1px #F7D117;
 		}
 		#listaavaliacoes {
-			display: none;
+			display: flex;
 			background-color: rgba(0,0,0,0.5);
 			border: 2px solid #4A7C59;
 			border-radius: 14px;
 			flex-direction: column;
-			justify-content: center;
+			margin-top: 20px;
 			width: 90%;
 			padding: 10px;
 			height: 500px;
@@ -1683,7 +1683,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			alert('Coloque uma nota');
 		}
 		notausuario.textContent = inputavaliacao.value;
-      listaavaliacoes.style.display = 'flex';
 	  const novomodeloavaliacao =  modeloavaliacao.cloneNode(true);
 	  novomodeloavaliacao.style.display = 'flex';
 	 const nomeusuariop = novomodeloavaliacao.querySelector('.nomeusuario');
