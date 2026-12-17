@@ -1635,6 +1635,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const listaavaliacao = document.getElementById('listaavaliacao');
 	const modeloavaliacao = document.querySelector('.modeloavaliacao');
 	const inputnome = document.querySelector('.inputnome');
+	const comentario = document.querySelector('.comentario');
 	
 	const estrelas = document.querySelectorAll('.estrelas span');
     const inputavaliacao = document.getElementById('inputavaliacao');
@@ -1660,7 +1661,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	 const nomeusuariop = novomodeloavaliacao.querySelector('.nomeusuario');
 		nomeusuariop.textContent = inputnome.value + ":";
 		const avaliacaousuariop = novomodeloavaliacao.querySelector('.avaliacaousuario');
-		const comentario = document.querySelector('.comentario');
 		avaliacaousuariop.textContent = comentario.value;
 	}
 	instajanu.addEventListener('click', () => {
