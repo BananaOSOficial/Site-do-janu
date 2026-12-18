@@ -1371,7 +1371,7 @@
 			-webkit-text-stroke: 1px #F7D117;
 		}
 		#listaavaliacoes {
-			display: flex;
+			display: none;
 			background-color: rgba(0,0,0,0.8);
 			border: 2px solid #4A7C59;
 			border-radius: 14px;
@@ -1723,6 +1723,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		    .select('nome, nota, comentario');
 		
 		    if (error || !data.length) return;
+		    listaavaliacoes.style.display = 'flex';
 		    data.forEach(renderizarAvaliacoes);
 	}
 	enviaravaliacao.onclick = async function() {
