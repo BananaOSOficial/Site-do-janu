@@ -1684,6 +1684,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const modeloavaliacao = document.querySelector('.modeloavaliacao');
 	const inputnome = document.querySelector('.inputnome');
 	const comentario = document.querySelector('.comentario');
+	const avaliarservico = document.querySelector('.avaliarservico');
 
 	const SUPABASE_URL = 'https://stpjlerjvwjblewvgdqs.supabase.co';
 	const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0cGpsZXJqdndqYmxld3ZnZHFzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjI4ODQsImV4cCI6MjExMzAzODg4NH0.z1nOnrsO_wGnVlBc2OKzmoCPd0YyGn3nx-DMjPkDTy4';
@@ -1816,6 +1817,13 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
 		}
+		avaliarservico.style.background = '';
+		avaliarservico.style.color = '';
+		listaavaliacoes.style.background = '';
+		listaavaliacoes.style.color = '';
+		estrelas.forEach((span) => {
+			span.style.webkitTextStroke = '';
+		})
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizartema.classList.add('temaclaro');
@@ -1862,6 +1870,13 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
 		}
+		avaliarservico.style.background = 'rgba(255,255,255,0.5)';
+		estrelas.forEach((span) => {
+			span.style.webkitTextStroke = '1px #000';
+		})
+		avaliarservico.style.color = '#000';
+		listaavaliacoes.style.background = 'rgba(255,255,255,0.5)';
+		listaavaliacoes.style.color = '#000';
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
