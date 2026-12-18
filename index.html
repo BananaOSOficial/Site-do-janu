@@ -1707,7 +1707,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		nomeusuario.textContent = `${av.nome}:`
 		const avaliacaousuario = card.querySelector('.avaliacaousuario');
 		const notausuario = card.querySelector('.notausuario');
-		notausuario.textContent = `${av.nota}`;
+		notausuario.textContent = '★'.repeat(av.nota);
 		avaliacaousuario.textContent = `${av.comentario}`;
 		card.style.display = 'flex';
 		listaavaliacoes.appendChild(card);
