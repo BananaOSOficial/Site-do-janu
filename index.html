@@ -89,7 +89,7 @@
 			color: #fff;
 		}
 		body {
-			background: linear-gradient(#294B37, rgba(75,110,82,0.95));
+			background: rgba(75,110,82,0.95);
 			color: #fff;
 			transition: background 0.35s ease;
 			font-family: 'Playfair Display', serif;
@@ -1873,9 +1873,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizartema.classList.add('temaclaro');
-		body.style.background = "linear-gradient(rgba(46,125,50,0.6), rgba(46,125,50,0.6)), url('Jardim2.jpg')";
-		body.style.backgroundSize = 'auto auto, cover';
-		body.style.backgroundRepeat = 'no-repeat';
+		body.style.background = '#E5EEE5';
 		menu.style.background = 'linear-gradient(135deg, #F5F5F5, #DADADA, #EEEEEE)';
 		btnsmenu.forEach((button) => {
 		    const svgpath = button.querySelector('svg path');
