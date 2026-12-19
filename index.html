@@ -1460,11 +1460,13 @@
 			color: #FFF;
 			width: 100%;
 			height: 300px;
-			padding: 10px;
 		}
-		.banner2 p {
-			font-size: large;
+		.banner2pdiv {
+			display: flex;
+			align-items: center;
+			justify-content: flex-start;
 			height: 100%;
+			width: fit-content;
 			background: linear-gradient(90deg, #3A5F46, rgba(58, 95, 70, 0.5));
 		}
 	</style>
@@ -1479,7 +1481,9 @@
 	<div class="topodomain">
 		<p>Mdaçu Limp</p>
 	</div>
-	<div class="banner2"><p>Conte com a Mdaçu Limp para cuidar do seu jardim!</p></div>
+	<div class="banner2">
+		<div class="banner2pdiv"><p>Conte com a Mdaçu Limp para cuidar do seu jardim!</p></div>
+		</div>
 	<div class="textomain1">
 	<div id="textomain1h2div">
 	<img src="rocadeira.png">
