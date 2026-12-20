@@ -1836,6 +1836,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		lightbutton.style.transform = 'scale(1)';
 		informacoes.style.background = '';
 		informacoes.style.borderColor = '';
+		informacoes.style.boxShadow = '';
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '';
 			h2.style.textShadow = '';
@@ -1862,6 +1863,8 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		}
 		avaliarservico.style.background = '';
 		avaliarservico.style.color = '';
+		avaliarservico.style.boxShadow = '';
+		avaliarservico.style.borderColor = '';
 		listaavaliacoes.style.background = '';
 		listaavaliacoes.style.color = '';
 		estrelas.forEach((span) => {
@@ -1869,7 +1872,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		})
 		inputnome.style.background = '';
 		comentario.style.background = '';
-		banner2pdiv.style.background= '';
 	}
 	lightbutton.onclick = function() {
 		janelapersonalizartema.classList.add('temaclaro');
@@ -1917,15 +1919,17 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		localStorage.setItem('tema', 'claro');
 		}
 		avaliarservico.style.background = 'rgba(255,255,255,0.6)';
+		
 		estrelas.forEach((span) => {
 			span.style.webkitTextStroke = '1px #4A7C59';
 		})
 		avaliarservico.style.color = '#4A7C59';
+		avaliarservico.style.boxShadow = '-3px -3px 0 #569459';
+		avaliarservico.style.borderColor = '#6FB873';
 		listaavaliacoes.style.background = '#6FB873';
 		listaavaliacoes.style.color = '#4A7C59';
 		inputnome.style.background = '#568F65';
 		comentario.style.background = '#568F65';
-		banner2pdiv.style.background = 'linear-gradient(90deg, #b9fabb 0%, rgba(185, 250, 187, 0.7) 45%, transparent 100%)';
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
