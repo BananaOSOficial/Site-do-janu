@@ -1440,6 +1440,7 @@
 			color: #A5D6A7;
 		}
 		.banner2 {
+			position: relative;
 			display: flex;
 			justify-content: flex-start;
 			align-items: center;
@@ -1450,8 +1451,11 @@
 			height: 300px;
 		}
 		.banner2 h1 {
+			position: absolute;
+			top: 0;
 			color: #fff;
-			text-shadow: 0 4px 0 #C0C0C0, 0 6px 15px #000;
+			text-shadow: 0 2px 0 #C0C0C0, 0 4px 15px #000;
+			z-index: 10;
 		}
 		.banner2pdiv {
 			display: flex;
