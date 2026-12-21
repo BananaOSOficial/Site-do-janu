@@ -628,7 +628,7 @@
 		}
 		.containercontato {
 			margin-top: 10px;
-			background-color: rgba(74,124,89,0.8);
+			background-color: #3A5F46;
 			border-radius: 14px;
 			backdrop-filter: blur(10px);
 			-webkit-backdrop-filter: blur(10px);
@@ -891,8 +891,8 @@
 			backdrop-filter: blur(10px);
 			background-size: contain, auto auto;
 			z-index: 10;
-			box-shadow: 0 4px 0 #3F6B4D;
-			border: 2px solid #4A7C59;
+			box-shadow: 0 4px 0 #4A7C59, 0 8px 5px rgba(0,0,0,0.25);
+			border: 2px solid #5c9e70;
 		}
 		.informacoes h2 {
 			background: transparent;
@@ -1295,7 +1295,7 @@
 			flex-direction: column;
 			align-items: center;
 			background: rgba(0,0,0,0.5);
-			border: 2px solid #4A7C59;
+			border: 2px solid #5c9e70;
 			backdrop-filter: blur(10px);
 			-webkit-backdrop-filter: blur(10px);
 			justify-content: center;
@@ -1305,7 +1305,7 @@
 			border-radius: 14px;
             width: fit-content;
 			padding: 25px;
-			box-shadow: 0 4px 0 #3F6B4D;
+			box-shadow: 0 4px 0 #4A7C59, 0 8px 5px rgba(0,0,0,0.25);
 		}
 		.avaliarservico p {
            font-family: "Bree Serif", serif;
@@ -1829,8 +1829,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
 		informacoes.style.background = '';
-		informacoes.style.borderColor = '';
-		informacoes.style.boxShadow = '';
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '';
 			h2.style.textShadow = '';
@@ -1841,7 +1839,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		containergaleriaservicos.style.color = '';
 		containercontato.style.background = '';
 		containercontato.style.borderColor = '';
-		containercontato.style.boxShadow = '';
 		svgpathcontainercontato.style.fill = '';
 		textomain2todosp.forEach((p) => {
 			p.style.color = '';
@@ -1857,8 +1854,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		}
 		avaliarservico.style.background = '';
 		avaliarservico.style.color = '';
-		avaliarservico.style.boxShadow = '';
-		avaliarservico.style.borderColor = '';
 		listaavaliacoes.style.background = '';
 		listaavaliacoes.style.color = '';
 		estrelas.forEach((span) => {
@@ -1883,8 +1878,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		darkbutton.style.transform = 'scale(1)';
 		informacoes.style.background = "url('Fundotemaclaro.png'), linear-gradient(#C8E6C9, #C8E6C9)";
 		informacoes.style.backgroundSize = 'cover, auto auto';
-		informacoes.style.borderColor = '#5C9A6B';
-		informacoes.style.boxShadow = '0 4px 0 #4A7C59';
 
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '#4A7C59';
@@ -1896,7 +1889,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		containergaleriaservicos.style.borderColor = '#C0C0C0';
 		containergaleriaservicos.style.color = '#000';
 		containercontato.style.background = '#6FB873';
-		containercontato.style.boxShadow = '0 4px 0 #4A7C59, 0 8px 5px rgba(0,0,0,0.25)';
 		svgpathcontainercontato.style.fill = '#4A7C59';
 		textomain2todosp.forEach((p) => {
 			p.style.color = '#000';
@@ -1916,8 +1908,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			span.style.webkitTextStroke = '1px #4A7C59';
 		})
 		avaliarservico.style.color = '#4A7C59';
-		avaliarservico.style.boxShadow = '0 4px 0 #4A7C59';
-		avaliarservico.style.borderColor = '#5C9A6B';
 		listaavaliacoes.style.background = '#6FB873';
 		listaavaliacoes.style.color = '#4A7C59';
 		banner2pdiv.style.background = 'linear-gradient(90deg, rgba(184, 213, 193, 0.8) 0%, rgba(184,213,193,0.6) 45%, transparent 100%)'
