@@ -1830,7 +1830,9 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
 		informacoes.style.background = '';
-		informacoes.style.color = '';
+		informacoes.forEach((p) => {
+		p.style.color = '';
+		});
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '';
 			h2.style.textShadow = '';
@@ -1880,7 +1882,9 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		darkbutton.style.transform = 'scale(1)';
 		informacoes.style.background = "url('Fundotemaclaro.png'), linear-gradient(#7bd47f, #7bd47f)";
 		informacoes.style.backgroundSize = 'cover, auto auto';
-        informacoes.style.color = '#fff';
+        informacoes.forEach((p) => {
+			p.style.color = '#fff';
+		});
 		informacoesh2.forEach((h2) => {
 			h2.style.color = '#1e2e21';
 			h2.style.textShadow = 'none';
