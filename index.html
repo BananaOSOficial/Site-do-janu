@@ -1314,8 +1314,8 @@
 		.avaliarservico p {
            font-family: "Bree Serif", serif;
 			margin-top: 0 !important;
-			color: #fff;
-			text-shadow: 0 2px 0 #C0C0C0;
+			color: #6FB873;
+			text-shadow: 0 2px 0 #4A7C59;
 			font-weight: bold;
 		}
 		.avaliarservico input {
@@ -1859,7 +1859,8 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		localStorage.setItem('tema', 'escuro');
 		}
 		avaliarservico.style.background = '';
-		avaliarservico.style.color = '';
+		avaliarservico.querySelector('p').style.color = '';
+		avaliarservico.querySelector('p').style.textShadow = '';
 		listaavaliacoes.style.background = '';
 		listaavaliacoes.style.color = '';
 		estrelas.forEach((span) => {
@@ -1908,7 +1909,8 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		localStorage.setItem('tema', 'claro');
 		}
 		avaliarservico.style.background = '#7bd47f';
-		
+		avaliarservico.querySelector('p').style.color = '#fff';
+		avaliarservico.querySelector('p').style.textShadow = '0 2px 0 #C0C0C0';
 		estrelas.forEach((span) => {
 			span.style.webkitTextStroke = '1px #4A7C59';
 		})
