@@ -620,7 +620,7 @@
 			padding: 5px;
 			box-shadow: 0 4px 0 #568F65, 0 15px 5px rgba(0,0,0,0.1);
 		}
-		.containercontato svg path {
+		.containercontato svg {
            filter: drop-shadow(0 2px 0 #4A7C59);
 		}
 		.containercontato h2 {
@@ -1734,6 +1734,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const comentario = document.querySelector('.comentario');
 	const avaliarservico = document.querySelector('.avaliarservico');
     const svgpathcontainercontato = containercontato.querySelector('svg path');
+	const svgcontainercontato = containercontato.querySelector('svg');
 	const SUPABASE_URL = 'https://stpjlerjvwjblewvgdqs.supabase.co';
 	const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN0cGpsZXJqdndqYmxld3ZnZHFzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjI4ODQsImV4cCI6MjExMzAzODg4NH0.z1nOnrsO_wGnVlBc2OKzmoCPd0YyGn3nx-DMjPkDTy4';
 	const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
@@ -1860,7 +1861,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		containercontato.querySelector('h2').style.textShadow = '';
 		containercontato.style.borderColor = '';
 		svgpathcontainercontato.style.fill = '';
-		svgpathcontainercontato.style.filter = '';
+		svgcontainercontato.style.filter = '';
 		textoluiz.style.background = '';
 		textoluiz.style.color = '';
 		textojanu.style.background = '';
@@ -1913,7 +1914,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		containercontato.querySelector('h2').style.color = '#fff';
 		containercontato.querySelector('h2').style.textShadow = '0 2px 0 #C0C0C0';
 		svgpathcontainercontato.style.fill = '#4A7C59';
-		svgpathcontainercontato.style.filter = 'drop-shadow(0 2px 0 #3A5F46)';
+		svgcontainercontato.style.filter = 'drop-shadow(0 2px 0 #3A5F46)';
 		textoluiz.style.background = 'rgba(255,255,255,0.5)';
 		textoluiz.style.color = '#000';
 		textojanu.style.background = 'rgba(255,255,255,0.5)';
