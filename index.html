@@ -1883,7 +1883,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		})
 		banner2pdiv.style.background = '';
 	}
-	darkbutton.onclick = ativartemaescuro();
+	darkbutton.onclick = ativartemaescuro;
 	function ativartemaclaro() {
 		janelapersonalizartema.classList.add('temaclaro');
 		body.style.background = '#B8D5C1';
@@ -1937,7 +1937,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		listaavaliacoes.style.color = '#4A7C59';
 		banner2pdiv.style.background = 'linear-gradient(90deg, rgba(184, 213, 193, 1) 0%, rgba(184,213,193,0.6) 45%, transparent 100%)';
 	}
-	lightbutton.onclick = ativartemaclaro();
+	lightbutton.onclick = ativartemaclaro;
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
 			const umadasjanelasestaaberta = janelacontato.classList.contains('aberta') || janelasobrenos.classList.contains('aberta');
