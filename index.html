@@ -104,6 +104,9 @@
 		main {
           padding-bottom: 0 !important;
 		}
+		.fotosdagaleria {
+		   grid-template-columns: 1fr 1fr !important;
+		}
 	}
 		button {
 			user-select: none;
@@ -699,7 +702,7 @@
 		}
 		.fotosdagaleria {
 			display: grid;
-			grid-template-columns: 1fr 1fr;
+			grid-template-columns: 1fr 1fr 1fr 1fr;
 			justify-self: center;
 			align-items: center;
 			gap: 10px;
@@ -726,6 +729,7 @@
 			grid-column: 1 / -1;
 			object-fit: cover;
 			width: 100%;
+			height: 300px;
 		}
 		#containerjardineiro {
 			display: flex;
