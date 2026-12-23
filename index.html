@@ -1937,18 +1937,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		banner2pdiv.style.background = 'linear-gradient(90deg, rgba(184, 213, 193, 1) 0%, rgba(184,213,193,0.6) 45%, transparent 100%)';
 	}
 	lightbutton.onclick = ativartemaclaro;
-	function enternosdivswhatsappeinstagramluiz(el) {
-		el.addEventListener('keydown', (e) => {
-			const umadasjanelasestaaberta = janelacontato.classList.contains('aberta') || janelasobrenos.classList.contains('aberta');
-			const teclas = e.key === 'Enter' || e.key === ' ';
-			if (teclas && umadasjanelasestaaberta) {
-				e.preventDefault();
-	            el.click();
-			} else {
-				return;
-			}
-	});
-	}
 	const elementosparaanimar = document.querySelectorAll('.fotosdagaleria, .imgetextosantesedepois');
 
 	const Intersectionobservador = new IntersectionObserver((entradas) => {
