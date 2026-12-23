@@ -1831,7 +1831,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		body.style.overflow = 'hidden';
 	}
 	const temasalvonolocalstorage = localStorage.getItem('tema');
-	darkbutton.onclick = function ativartemaescuro() {
+	function ativartemaescuro() {
 		janelapersonalizartema.classList.remove('temaclaro');
 		body.style.background = '';
 		menu.style.background = '';
@@ -1883,7 +1883,10 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		})
 		banner2pdiv.style.background = '';
 	}
-	lightbutton.onclick = function ativartemaclaro() {
+	darkbutton.onclick {
+		ativartemaescuro();
+	}
+	function ativartemaclaro() {
 		janelapersonalizartema.classList.add('temaclaro');
 		body.style.background = '#B8D5C1';
 		menu.style.background = 'linear-gradient(135deg, #F5F5F5, #DADADA, #EEEEEE)';
@@ -1934,7 +1937,10 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		})
 		listaavaliacoes.style.background = '#6FB873';
 		listaavaliacoes.style.color = '#4A7C59';
-		banner2pdiv.style.background = 'linear-gradient(90deg, rgba(184, 213, 193, 1) 0%, rgba(184,213,193,0.6) 45%, transparent 100%)'
+		banner2pdiv.style.background = 'linear-gradient(90deg, rgba(184, 213, 193, 1) 0%, rgba(184,213,193,0.6) 45%, transparent 100%)';
+	}
+	lightbutton.onclick {
+		ativartemaclaro();
 	}
 	function enternosdivswhatsappeinstagramluiz(el) {
 		el.addEventListener('keydown', (e) => {
