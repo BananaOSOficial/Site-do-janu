@@ -91,6 +91,14 @@
 		.listaavaliacoes {
             align-self: center !important;
 		}
+		.textomain2 {
+          position: static !important;
+		  margin-top: 20px;
+		}
+		.avaliarservico {
+          position: static !important;
+		 margin-top: 20px;
+		}
 	}
 		button {
 			user-select: none;
@@ -596,12 +604,11 @@
 		}
 		.textomain2 {
 			display: flex;
-			margin-top: 20px;
+			position: fixed;
+			right: 10px;
+			top: 330px;
 			border-radius: 14px;
-			justify-content: center;
-			align-self: flex-end;
 			width: fit-content;
-			position: relative;
 		}
 		.textomain2 p {
 			margin-top: 5px;
@@ -903,7 +910,6 @@
 			-webkit-backdrop-filter: blur(10px);
 			backdrop-filter: blur(10px);
 			background-size: contain, auto auto;
-			align-self: flex-end;
 			z-index: 10;
 			box-shadow: 0 4px 0 #568F65, 0 15px 5px rgba(0,0,0,0.08);
 			border: 2px solid #5c9e70;
@@ -1308,6 +1314,9 @@
 		.avaliarservico {
 			display: flex;
 			flex-direction: column;
+			position: fixed;
+			top: 380px;
+			right: 10px;
 			align-items: center;
 			background: #3A5F46;
 			border: 2px solid #5c9e70;
@@ -1316,7 +1325,6 @@
 			justify-content: center;
 			align-self: flex-end;
 			gap: 10px;
-			margin-top: 20px;
 			border-radius: 10px;
             width: fit-content;
 			color: #6FB873;
