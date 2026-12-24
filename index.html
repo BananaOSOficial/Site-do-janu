@@ -1542,7 +1542,10 @@
 			left: 0;
 			width: 100dvw;
 			height: 100dvh;
-			background: rgba(0,0,0,0.1);
+			background: rgba(0,0,0,0.5);
+			backdrop-filter: blur(10px);
+			-webkit-backdrop-filter: blur(10px);
+			z-index: 110;
 		}
 		.janelaimagem img {
 			max-width: 95dvw;
@@ -1552,8 +1555,8 @@
 		#fecharjanelaimagem {
 			display: flex;
 			position: fixed;
-			top: 10px;
-			left: 10px;
+			top: 5px;
+			left: 5px;
 			background-color: #6FB873;
 			color: #fff;
 			width: 64px;
