@@ -1882,11 +1882,12 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			imgjanelaimagem.src = img.src;
 			janelaimagem.style.display = 'flex';
 			body.style.overflow = 'hidden';
-			document.html.style.overflow = 'hidden';
+			document.documentElement.style.overflow = 'hidden';
 		});
 	});
 	fecharjanelaimagem.onclick = function() {
 		janelaimagem.style.display = 'none';
+		document.documentElement.style.overflow = '';
 		body.style.overflow = '';
 	}
 	function renderizarAvaliacoes(av) {
