@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Mdaçu Limp - Roçadas e Jardinagem</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1534,7 +1534,7 @@
 <main>
 	<div class="banner2">
 		<div class="banner2pdiv">
-		<img src="logo.png">
+		<img src="logo.png" alt="Logo da Mdaçu Limp">
 			<h1>Grama alta?</h1>
 		<p>Conte com a Mdaçu Limp para cuidar do seu jardim!</p></div>
 		</div>
@@ -1864,9 +1864,9 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const observador = new IntersectionObserver(entries => {
 		entries.forEach(entry => {
 			if (entry.isIntersecting) {
-				personalizartema.style.display = "none";
+				personalizartema.style.bottom = '135px';
 			} else {
-				personalizartema.style.display = "flex";
+				personalizartema.style.bottom = '';
 			}
 		})
 		}, {
