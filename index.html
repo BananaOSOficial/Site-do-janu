@@ -1863,10 +1863,12 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		img.addEventListener('click', () => {
 			imgjanelaimagem.src = img.src;
 			janelaimagem.style.display = 'flex';
+			body.style.overflow = 'hidden';
 		});
 	});
 	fecharjanelaimagem.onclick = function() {
 		janelaimagem.style.display = 'none';
+		body.style.overflow = '';
 	}
 	function renderizarAvaliacoes(av) {
 		const card = modeloavaliacao.cloneNode(true);
