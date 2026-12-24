@@ -1838,7 +1838,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const estrelas = document.querySelectorAll('.estrelas span');
     const inputavaliacao = document.getElementById('inputavaliacao');
 	const banner2pdiv = document.querySelector('.banner2pdiv');
-	const fotosdagaleria = document.querySelector('.fotosdagaleria');
+	const fotosdagaleriatodasimg = document.querySelectorAll('.fotosdagaleria img');
 	const janelaimagem = document.querySelector('.janelaimagem');
 	const imgjanelaimagem = document.querySelector('.imgjanelaimagem');
 	const fecharjanelaimagem = document.getElementById('fecharjanelaimagem');
@@ -1853,7 +1853,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		});
 	});
 	});
-	fotosdagaleria.forEach((img) => {
+	fotosdagaleriatodasimg.forEach((img) => {
 		img.addEventListener('click', () => {
 			imgjanelaimagem.src = img.src;
 			janelaimagem.style.display = 'flex';
