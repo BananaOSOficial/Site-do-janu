@@ -1621,6 +1621,16 @@
 			border-bottom: 1.5px solid #5c9e70;
 			padding-bottom: 2px;
 		}
+		#notap {
+			color: yellow;
+			text-shadow: none;
+			text-shadow: 0 2px 0 #F7D117;
+		}
+		#estrelasep {
+			display: flex;
+			gap: 2px;
+			flex-direction: column;
+		}
 	</style>
 </head>
 <body>
@@ -1735,6 +1745,7 @@
 	<div class="avaliarservico">
 		<img src="Avaliarimg.png">
 		<p>Avaliar meu serviço</p>
+		<div id="estrelasep">
 		<div class="estrelas">
 			<span data-nota="1" class="estrela1">★</span>
 			<span data-nota="2" class="estrela2">★</span>
@@ -1743,6 +1754,7 @@
 			<span data-nota="5" class="estrela5">★</span>
 		</div>
 		<p id="notap"></p>
+		</div>
 		<input class="inputnome" placeholder="Seu nome">
 		<textarea class="comentario" placeholder="Escreva seu comentário aqui..."></textarea>
 		<input id="inputavaliacao" type="hidden">
