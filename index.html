@@ -1736,12 +1736,13 @@
 		<img src="Avaliarimg.png">
 		<p>Avaliar meu serviço</p>
 		<div class="estrelas">
-			<span data-nota="1" title="Péssimo">★</span>
-			<span data-nota="2" title="Ruim">★</span>
-			<span data-nota="3" title="Mediano">★</span>
-			<span data-nota="4" title="Bom">★</span>
-			<span data-nota="5" title="Excelente">★</span>
+			<span data-nota="1" class="estrela1">★</span>
+			<span data-nota="2" class="estrela2">★</span>
+			<span data-nota="3" class="estrela3">★</span>
+			<span data-nota="4" class="estrela4">★</span>
+			<span data-nota="5" class="estrela5">★</span>
 		</div>
+		<p id="notap"></p>
 		<input class="inputnome" placeholder="Seu nome">
 		<textarea class="comentario" placeholder="Escreva seu comentário aqui..."></textarea>
 		<input id="inputavaliacao" type="hidden">
@@ -1936,6 +1937,28 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const janelaimagem = document.querySelector('.janelaimagem');
 	const imgjanelaimagem = document.querySelector('.imgjanelaimagem');
 	const fecharjanelaimagem = document.getElementById('fecharjanelaimagem');
+	const notap = document.getElementById('notap');
+	const estrela1 = document.querySelector('.estrela1');
+	const estrela2 = document.querySelector('.estrela2');
+	const estrela3 = document.querySelector('.estrela3');
+	const estrela4 = document.querySelector('.estrela4');
+	const estrela5 = document.querySelector('.estrela5');
+
+	estrela1.onclick = function() {
+		notap.textContent = 'Péssimo';
+	}
+	estrela2.onclick = function() {
+		notap.textContent = 'Ruim';
+	}
+	estrela3.onclick = function() {
+		notap.textContent = 'Mediano';
+	}
+	estrela4.onclick = function() {
+		notap.textContent = 'Bom';
+	}
+	estrela5.onclick = function() {
+		notap.textContent = 'Excelente';
+	}
 	estrelas.forEach((estrela) => {
 		estrela.addEventListener('click', () => {
 			const nota = Number(estrela.dataset.nota);
