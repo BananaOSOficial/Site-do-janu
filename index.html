@@ -1991,19 +1991,19 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const estrela5 = document.querySelector('.estrela5');
 
 	estrela1.onclick = function() {
-		notap.textContent = 'Péssimo';
+		notap.textContent = '😡 Péssimo';
 	}
 	estrela2.onclick = function() {
-		notap.textContent = 'Ruim';
+		notap.textContent = '🙁 Ruim';
 	}
 	estrela3.onclick = function() {
-		notap.textContent = 'Mediano';
+		notap.textContent = '😐 Mediano';
 	}
 	estrela4.onclick = function() {
-		notap.textContent = 'Bom';
+		notap.textContent = '😄 Bom';
 	}
 	estrela5.onclick = function() {
-		notap.textContent = 'Excelente';
+		notap.textContent = '🤩 Excelente';
 	}
 	estrelas.forEach((estrela) => {
 		estrela.addEventListener('click', () => {
@@ -2155,9 +2155,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	darkbutton.onclick = ativartemaescuro;
 	function ativartemaclaro() {
 		janelapersonalizartema.classList.add('temaclaro');
-		body.style.background = 'linear-gradient(rgba(184,213,193,0.7), rgba(184,213,193,0.7)), url("Jardim6.jpg")';
-		body.style.backgroundSize = 'auto auto, cover';
-		body.style.backgroundPosition = '0 0, center';
+		body.style.background = '#B8D5C1';
 		menu.style.background = '#B8D5C1';
 		btnsmenu.forEach((button) => {
 		    const svgpath = button.querySelector('svg path');
