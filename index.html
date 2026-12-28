@@ -954,7 +954,7 @@
 			padding: 15px;
 			border-radius: 10px;
 			position: relative;
-		    background: url('Fundo.png'), linear-gradient(#3A5F46, #3A5F46);
+		    background: url('Fundo.jpeg');
 			transition: background 0.35s ease;
 			-webkit-backdrop-filter: blur(10px);
 			backdrop-filter: blur(10px);
@@ -2124,7 +2124,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		personalizartema.classList.remove('temaclaro');
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
-		informacoes.style.background = '';
 		informacoes.querySelectorAll('p').forEach((p) => {
 		p.style.color = '';
 		});
@@ -2170,8 +2169,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		personalizartema.classList.add('temaclaro');
 		lightbutton.style.transform = 'scale(1.1)';
 		darkbutton.style.transform = 'scale(1)';
-		informacoes.style.background = "url('Fundotemaclaro.png'), linear-gradient(#7bd47f, #7bd47f)";
-		informacoes.style.backgroundSize = 'cover, auto auto';
         informacoes.querySelectorAll('p').forEach((p) => {
 			p.style.color = '#fff';
 		});
