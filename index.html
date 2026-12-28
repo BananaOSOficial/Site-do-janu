@@ -1370,7 +1370,7 @@
 			display: flex;
 			flex-direction: column;
 			align-items: center;
-			background: #3A5F46;
+			background: url('Fundoavaliação.jpeg');
 			border: 2px solid #5c9e70;
 			backdrop-filter: blur(10px);
 			-webkit-backdrop-filter: blur(10px);
@@ -1437,9 +1437,10 @@
 			flex-direction: row;
 			align-items: center;
 			justify-content: center;
-			padding: 10px 30px;
+			padding: 10px 20px;
 			border-radius: 14px;
 			gap: 10px;
+			background-color: #6FB873;
 			border: 1px solid #A5D6A7;
 		}
 		.estrelas span {
@@ -2135,9 +2136,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
 		}
-		avaliarservico.style.background = '';
-		avaliarservico.querySelector('p').style.color = '';
-		avaliarservico.querySelector('p').style.textShadow = '';
 		listaavaliacoes.style.background = '';
 		listaavaliacoes.style.color = '';
 		banner2pdiv.style.background = '';
@@ -2186,9 +2184,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
 		}
-		avaliarservico.style.background = '#7bd47f';
-		avaliarservico.querySelector('p').style.color = '#fff';
-		avaliarservico.querySelector('p').style.textShadow = '0 2px 0 #C0C0C0';
 		listaavaliacoes.style.background = '#6FB873';
 		listaavaliacoes.style.color = '#4A7C59';
 		banner2pdiv.style.background = 'linear-gradient(90deg, #B8D5C1 0%, rgba(184,213,193,0.6) 45%, transparent 100%)';
