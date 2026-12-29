@@ -2003,33 +2003,38 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	estrela1.onclick = function() {
 		notap.textContent = '😡 Péssimo';
 		notap.classList.remove('visivel');
-		void notap.offsetWidth;
+		setTimeout(() => {
 	    notap.classList.add('visivel');
-	}
+		}, 10);
+	};
 	estrela2.onclick = function() {
 		notap.textContent = '🙁 Ruim';
 		notap.classList.remove('visivel');
-		void notap.offsetWidth;
-		notap.classList.add('visivel');
-	}
+		setTimeout(() => {
+		notap.classList.add('visivel')
+		}, 10);
+	};
 	estrela3.onclick = function() {
 		notap.textContent = '😐 Mediano';
 		notap.classList.remove('visivel');
-		void notap.offsetWidth;
+		setTimeout(() => {
 		notap.classList.add('visivel');
-	}
+		}, 10);
+	};
 	estrela4.onclick = function() {
 		notap.textContent = '😄 Bom';
 		notap.classList.remove('visivel');
-		void notap.offsetWidth;
+		setTimeout(() => {
 		notap.classList.add('visivel');
+		}, 10);
 	}
 	estrela5.onclick = function() {
 		notap.textContent = '🤩 Excelente';
 		notap.classList.remove('visivel');
-		void notap.offsetWidth;
+		setTimeout(() => {
 		notap.classList.add('visivel');
-	}
+		}, 10);
+	};
 	estrelas.forEach((estrela) => {
 		estrela.addEventListener('click', () => {
 			const nota = Number(estrela.dataset.nota);
