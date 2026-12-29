@@ -1643,6 +1643,8 @@
 			color: #6FB873;
 			align-self: flex-start;
 			text-shadow: 0 1px 0 #4A7C59;
+			opacity: 0;
+			transition: opacity 0.5s ease;
 			font-family: "Inter", sans-serif;
 		}
 		#estrelasep {
@@ -1997,18 +1999,23 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 
 	estrela1.onclick = function() {
 		notap.textContent = '😡 Péssimo';
+	    notap.style.opacity = '1';
 	}
 	estrela2.onclick = function() {
 		notap.textContent = '🙁 Ruim';
+		notap.style.opacity = '1';
 	}
 	estrela3.onclick = function() {
 		notap.textContent = '😐 Mediano';
+		notap.style.opacity = '1';
 	}
 	estrela4.onclick = function() {
 		notap.textContent = '😄 Bom';
+		notap.style.opacity = '1';
 	}
 	estrela5.onclick = function() {
 		notap.textContent = '🤩 Excelente';
+		notap.style.opacity = '1';
 	}
 	estrelas.forEach((estrela) => {
 		estrela.addEventListener('click', () => {
