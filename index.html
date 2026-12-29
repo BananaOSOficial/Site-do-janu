@@ -1647,6 +1647,9 @@
 			transition: opacity 0.5s ease;
 			font-family: "Inter", sans-serif;
 		}
+		#notap.visivel {
+			opacity: 1;
+		}
 		#estrelasep {
 			display: flex;
 			gap: 10px;
@@ -2000,27 +2003,27 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	estrela1.onclick = function() {
 		notap.textContent = '😡 Péssimo';
 		notap.style.opacity = '0';
-	    notap.style.opacity = '1';
+	    notap.classList.add('visivel');
 	}
 	estrela2.onclick = function() {
 		notap.textContent = '🙁 Ruim';
 		notap.style.opacity = '0';
-		notap.style.opacity = '1';
+		notap.classList.add('visivel');
 	}
 	estrela3.onclick = function() {
 		notap.textContent = '😐 Mediano';
 		notap.style.opacity = '0';
-		notap.style.opacity = '1';
+		notap.classList.add('visivel');
 	}
 	estrela4.onclick = function() {
 		notap.textContent = '😄 Bom';
 		notap.style.opacity = '0';
-		notap.style.opacity = '1';
+		notap.classList.add('visivel');
 	}
 	estrela5.onclick = function() {
 		notap.textContent = '🤩 Excelente';
 		notap.style.opacity = '0';
-		notap.style.opacity = '1';
+		notap.classList.add('visivel');
 	}
 	estrelas.forEach((estrela) => {
 		estrela.addEventListener('click', () => {
