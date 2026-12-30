@@ -147,6 +147,10 @@
 		#containerjardineiro {
 			align-self: center !important;
 		}
+		#containeravaliacoes {
+			flex-direction: column !important;
+			gap: 0 !important;
+		}
 	}
 		button {
 			user-select: none;
@@ -1709,6 +1713,13 @@
 			backdrop-filter: blur(10px);
 			-webkit-backdrop-filter: blur(10px);
 		}
+		#containeravaliacoes {
+			display: flex;
+			flex-direction: row;
+			align-items: center;
+			justify-content: center;
+			gap: 10px;
+			}
 	</style>
 </head>
 <body>
@@ -1820,6 +1831,7 @@
 	</div>
 	</div>
 	</div>
+	<div id="containeravaliacoes">
 	<div class="avaliarservico">
 		<div class="conteudoavaliarcard">
 		<img src="Avaliarimg.png">
@@ -1851,6 +1863,7 @@
 			<p class="avaliacaousuario"></p>
 			</div>
 		</div>
+	</div>
 	</div>
 	<div id="entreemcontatodiv">
 		<svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
