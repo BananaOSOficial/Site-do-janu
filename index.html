@@ -1507,8 +1507,7 @@
 		    width: 100% !important;
 			padding: 5px 0 5px 5px;
 			text-align: left;
-			background-color: rgba(0,0,0,0.3);
-			backdrop-filter: blur(10px);
+			background: linear-gradient(#88C48C, #3F6F56);
 			-webkit-backdrop-filter: blur(10px);
 		}
 		.modeloavaliacao {
@@ -2225,8 +2224,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		if (temasalvonolocalstorage !== 'escuro') {
 		localStorage.setItem('tema', 'escuro');
 		}
-		listaavaliacoes.style.background = '';
-		listaavaliacoes.style.color = '';
 		banner2pdiv.style.background = '';
 	}
 	darkbutton.onclick = ativartemaescuro;
@@ -2265,8 +2262,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		if (temasalvonolocalstorage !== 'claro') {
 		localStorage.setItem('tema', 'claro');
 		}
-		listaavaliacoes.style.background = '#6FB873';
-		listaavaliacoes.style.color = '#4A7C59';
 		banner2pdiv.style.background = 'linear-gradient(90deg, #7fbf8a 0%, rgba(127,191,138,0.6) 45%, transparent 100%)';
 	}
 	lightbutton.onclick = ativartemaclaro;
