@@ -288,6 +288,7 @@
 		  font-weight: bolder;
 		  align-items: center;
 		  color: #F0F0F0;
+			text-shadow: 0 2px 5px rgba(0,0,0,0.5);
       gap: 5px;
       transition: background 0.35s ease, transform 0.35s ease;
 	  }
@@ -295,6 +296,9 @@
 		  width: 32px;
 		  height: 32px;
 	  }
+		.menu button svg path {
+			filter: drop-shadow(0 2px 5px rgba(0,0,0,0.5));
+		}
 	  header #abrirmenubtn {
 		  display: flex;
 		  position: absolute;
