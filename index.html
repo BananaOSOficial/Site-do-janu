@@ -283,14 +283,11 @@
 		.menu button {
 			display: flex;
 			flex-direction: row;
-		  border-radius: 14px;
 		  background: transparent;
-		  width: 90%;
+		  width: fit-content;
 		  margin-top: 10px;
       border: none;
       margin-left: 5px;
-		  padding-top: 20px;
-		  padding-bottom: 20px;
 		  height: 32px;
 		  font-weight: bolder;
 		  align-items: center;
@@ -2186,14 +2183,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		janelapersonalizartema.classList.remove('temaclaro');
 		body.style.background = '';
 		menu.style.background = '';
-		btnsmenu.forEach((button) => {
-			const svgpath = button.querySelector('svg path');
-			svgpath.style.fill = '';
-			svgpath.style.stroke = '';
-			button.style.backgroundColor = '';
-			button.style.borderColor = '';
-			button.style.color = '';
-		});
 		personalizartema.classList.remove('temaclaro');
 		darkbutton.style.transform = 'scale(1.1)';
 		lightbutton.style.transform = 'scale(1)';
@@ -2226,13 +2215,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		janelapersonalizartema.classList.add('temaclaro');
 		body.style.background = '#7fbf8a';
 		menu.style.background = '#B8D5C1';
-		btnsmenu.forEach((button) => {
-		    const svgpath = button.querySelector('svg path');
-			svgpath.style.fill = '#3F6C59';
-			button.style.backgroundColor = '#6FB873';
-			button.style.borderColor = '#3F6C59';
-			button.style.color = '#3F6C59';
-		});
 		personalizartema.classList.add('temaclaro');
 		lightbutton.style.transform = 'scale(1.1)';
 		darkbutton.style.transform = 'scale(1)';
