@@ -2099,7 +2099,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	function renderizarAvaliacoes(av) {
 		const card = modeloavaliacao.cloneNode(true);
 		const nomeusuario = card.querySelector('.nomeusuario');
-		nomeusuario.textContent = `${av.nome}:`
+		nomeusuario.textContent = `${av.nome}`
 		const avaliacaousuario = card.querySelector('.avaliacaousuario');
 		const notausuario = card.querySelector('.notausuario');
 		notausuario.textContent = '★'.repeat(av.nota);
