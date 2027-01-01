@@ -2292,15 +2292,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		let numerojanu = '554498897882';
 		window.open(`https://wa.me/${numerojanu}`, "_blank");
 	});
-abrirmenubtn.onclick = function() {
-	if (menu.classList.contains('aberto')) {
-	menu.classList.remove('aberto');
-  abrirmenubtn.classList.remove('selecionado');
-} else {
-	menu.classList.add('aberto');
-  abrirmenubtn.classList.add('selecionado');
-}
-}
 window.onload = function() {
 	const temasalvo = localStorage.getItem('tema');
 	if (temasalvo === 'claro') {
