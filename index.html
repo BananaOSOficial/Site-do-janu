@@ -2139,6 +2139,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		
 		    if (error || !data.length) return;
 		    sejaoprimeiro.style.display = 'none';
+		    card.style.display = 'flex';
 		    data.forEach(renderizarAvaliacoes);
 	}
 	enviaravaliacao.onclick = async function() {
