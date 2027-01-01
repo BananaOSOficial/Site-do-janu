@@ -1846,6 +1846,7 @@
 		<div class="modeloavaliacao">
 			<div class= "notausuariodiv">
 			<p class="notausuario"></p>
+			<p class="oqueachoup"></p>
 			</div>
 			<div id="nomeeavaliacaodiv">
 			<p class="nomeusuario"></p>
@@ -2036,6 +2037,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const estrela3 = document.querySelector('.estrela3');
 	const estrela4 = document.querySelector('.estrela4');
 	const estrela5 = document.querySelector('.estrela5');
+	const oqueachoup = document.querySelector('.oqueachoup');
 
 	estrela1.onclick = function() {
 		notap.classList.remove('visivel');
@@ -2103,6 +2105,21 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		const avaliacaousuario = card.querySelector('.avaliacaousuario');
 		const notausuario = card.querySelector('.notausuario');
 		notausuario.textContent = '★'.repeat(av.nota);
+		if (av.nota === 5) {
+			oqueachoup.textContent = '🤩 Excelente';
+		}
+		if (av.nota === 4) {
+			oqueachoup.textContent = '😄 bom';
+		}
+		if (av.nota === 3) {
+			oqueachoup.textContent = '😐 Mediano';
+		}
+		if (av.nota === 2) {
+			oqueachoup.textContent = '🙁 Ruim';
+		}
+		if (av.nota === 1) {
+			oqueachoup.textContent = '😡 Péssimo';
+		}
 		avaliacaousuario.textContent = `${av.comentario}`;
 		card.style.display = 'flex';
 		listaavaliacoes.appendChild(card);
