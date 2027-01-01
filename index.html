@@ -1849,6 +1849,7 @@
 	</div>
 	<div id="listaavaliacoes">
 		<h2>Lista das avaliações</h2>
+		<p id="sejaoprimeiro">Seja o primeiro a avaliar!</p>
 		<div class="modeloavaliacao">
 			<div class= "notausuariodiv">
 			<p class="notausuario"></p>
@@ -2044,6 +2045,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const estrela4 = document.querySelector('.estrela4');
 	const estrela5 = document.querySelector('.estrela5');
 	const oqueachoup = document.querySelector('.oqueachoup');
+	const sejaoprimeiro = document.getElementById('sejaoprimeiro');
 
 	estrela1.onclick = function() {
 		notap.classList.remove('visivel');
@@ -2127,7 +2129,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			oqueachoup.textContent = '😡 Péssimo';
 		}
 		avaliacaousuario.textContent = `${av.comentario}`;
-		card.style.display = 'flex';
+		sejaoprimeiro.style.display = 'block';
 		listaavaliacoes.appendChild(card);
 	}
 	async function carregaravaliacoes() {
