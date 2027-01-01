@@ -2129,6 +2129,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			oqueachoup.textContent = '😡 Péssimo';
 		}
 		avaliacaousuario.textContent = `${av.comentario}`;
+		card.style.display = 'flex';
 		sejaoprimeiro.style.display = 'none';
 		listaavaliacoes.appendChild(card);
 	}
@@ -2139,7 +2140,6 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		
 		    if (error || !data.length) return;
 		    sejaoprimeiro.style.display = 'none';
-		    card.style.display = 'flex';
 		    data.forEach(renderizarAvaliacoes);
 	}
 	enviaravaliacao.onclick = async function() {
