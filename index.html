@@ -2129,7 +2129,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 			oqueachoup.textContent = '😡 Péssimo';
 		}
 		avaliacaousuario.textContent = `${av.comentario}`;
-		sejaoprimeiro.style.display = 'block';
+		sejaoprimeiro.style.display = 'none';
 		listaavaliacoes.appendChild(card);
 	}
 	async function carregaravaliacoes() {
@@ -2138,7 +2138,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		    .select('nome, nota, comentario');
 		
 		    if (error || !data.length) return;
-		    listaavaliacoes.style.display = 'flex';
+		    sejaoprimeiro.style.display = 'none';
 		    data.forEach(renderizarAvaliacoes);
 	}
 	enviaravaliacao.onclick = async function() {
@@ -2167,7 +2167,7 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 		estrelas.forEach((estrela) => {
 			estrela.classList.remove('ativa');
 	});
-		listaavaliacoes.style.display = 'flex';
+		sejaoprimeiro.style.display = 'none';
 		renderizarAvaliacoes(data);
 	}
 	carregaravaliacoes();
