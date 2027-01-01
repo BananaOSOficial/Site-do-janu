@@ -200,6 +200,7 @@
 			background-position: center;
 			background-repeat: no-repeat, no-repeat;
 			height: 75px;
+			border-bottom: 1px solid #3A5F46;
 			z-index: 101;
 		}
 		header:after {
@@ -263,21 +264,14 @@
 			align-items: stretch;
 			justify-content: flex-start;
 			top: 0;
-			left: 0;
-			height: 100vh;
-			width: 210px;
+			bottom: 0;
+			height: 50px;
+			width: 100vw;
 			border-radius: 0 0 10px 0;
-			transform: translateX(-110%);
 			background: linear-gradient(#5B956B, #4A7C59);
-			box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+			box-shadow: 0 -4px 15px rgba(0,0,0,0.3);
 			transition: transform 0.35s ease, background 0.35s ease;
-			border-top: 1px solid rgba(63, 111, 86, 0.5);
-			
-		}
-		.menu.aberto {
-			transform: translateX(0);
-			top: 75px;
-		    height: calc(100vh - 75px);
+			border-top: 1px solid #3A5F46;
 		}
 		.menu button {
 			display: flex;
@@ -1742,9 +1736,6 @@
 </head>
 <body>
 <header>
-	<button id="abrirmenubtn"><svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M4 6H20M4 12H20M4 18H20" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-	</svg></button>
 </header>
 <main>
 	<div class="banner2">
