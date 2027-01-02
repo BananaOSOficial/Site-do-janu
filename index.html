@@ -269,7 +269,6 @@
 			bottom: 0;
 			height: 80px;
 			width: 100vw;
-			border-radius: 0 0 10px 0;
 			background: linear-gradient(#5B956B, #4A7C59);
 			box-shadow: 0 -4px 15px rgba(0,0,0,0.3);
 			transition: transform 0.35s ease, background 0.35s ease;
@@ -1187,7 +1186,7 @@
 			height: 125px;
 			gap: 5px;
 			border-top: 2px solid #3A5F46;
-			margin-top: 60px;
+			margin-top: calc(125px + 80px + 60px);
 		}
 		.rodape img {
 		   width: 100px;
@@ -2199,9 +2198,9 @@ const janelapersonalizartema = document.getElementById('janelapersonalizartema')
 	const observador = new IntersectionObserver(entries => {
 		entries.forEach(entry => {
 			if (entry.isIntersecting) {
-				personalizartema.style.bottom = '135px';
+				menu.style.bottom = '125px';
 			} else {
-				personalizartema.style.bottom = '';
+				menu.style.bottom = '';
 			}
 		})
 		}, {
